@@ -1,0 +1,14 @@
+# Versions used for the final runs (notebooks 04-06, Google Colab, torch 2.14.1+cu130).
+# Install torch first, to match your GPU: https://pytorch.org/get-started/locally/
+# Notebooks 01-03 used torch 2.7.1+cu128 (an RTX 5090 needs torch >= 2.7 with CUDA 12.8).
+transformers==4.57.1        # pinned: the token-selection code depends on this version
+huggingface-hub==0.36.2
+accelerate==1.10.1
+rapidfuzz==3.14.1
+decord==0.6.0               # video decoding; the notebooks fall back to PyAV (pip install av)
+easyocr==1.7.2              # only for the H2 analysis in notebook 05
+
+# Analysis and plots (versions not pinned)
+numpy
+pandas
+matplotlib

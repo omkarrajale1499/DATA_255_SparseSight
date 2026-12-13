@@ -1,0 +1,36 @@
+# Videos, frames and crops are never committed: they can show faces and licence plates
+*.mp4
+*.mkv
+*.webm
+*.m4a
+videos/
+crops/
+*overlay*.png
+*crops*.png
+*Human_Audit*.html
+*Audit_Recheck*.html
+
+# Large files the notebooks can recreate
+selections.jsonl
+predictions_shard*.jsonl
+
+# Local working folders, models and archives
+sparsesight_work/
+outputs/
+*.safetensors
+*.zip
+
+# Secrets
+.env
+*token*.txt
+kaggle.json
+
+# Python, Jupyter, Office and OS files
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+~$*
+.DS_Store
+Thumbs.db

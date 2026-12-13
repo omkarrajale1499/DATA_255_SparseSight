@@ -1,0 +1,42 @@
+[
+  {
+    "video_id": "2850",
+    "question_id": "1.0",
+    "question_type": "intention reasoning",
+    "timestamp (s)": 2.2,
+    "question": "what is the speed limit, and are there any traffic rules ?",
+    "correct_answer": "the speed limit is 40, and you must follow traffic rules as indicated by cyberabad traffic police"
+  },
+  {
+    "video_id": "2758",
+    "question_id": "2.0",
+    "question_type": "description",
+    "timestamp (s)": 2.2,
+    "question": "which advertisement features a person playing a guitar?",
+    "correct_answer": "zenith"
+  },
+  {
+    "video_id": "2405",
+    "question_id": "13.0",
+    "question_type": "location",
+    "timestamp (s)": 8.8,
+    "question": "which shop am i near that likely sells medical supplies?",
+    "correct_answer": "med plus"
+  },
+  {
+    "video_id": "4588",
+    "question_id": "6.0",
+    "question_type": "direction",
+    "timestamp (s)": 5.5,
+    "question": "which street should i take to visit the next store, and are there any pedestrian crossings nearby?",
+    "correct_answer": "take the main street, and there are pedestrian crossings right in front of the store"
+  },
+  {
+    "video_id": "2317",
+    "question_id": "13.0",
+    "question_type": "location",
+    "timestamp (s)": 8.8,
+    "question": "where should i go to catch a bus on this road?",
+    "correct_answer": "to the bus bay"
+  }
+]

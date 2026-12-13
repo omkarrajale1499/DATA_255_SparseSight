@@ -1,0 +1,1793 @@
+{
+  "stage": "uniform_random_dev_v1",
+  "n_questions": 200,
+  "implementation_sha256": "dabf7609ac658f758eb882964265095247a7e434f3dd2c07008f17f79e5c8325",
+  "timing_repeats": 5,
+  "conditions": [
+    {
+      "name": "unpruned",
+      "method": "unpruned",
+      "ratio": 1.0,
+      "seed": 0
+    },
+    {
+      "name": "uniform_0.5",
+      "method": "uniform",
+      "ratio": 0.5,
+      "seed": 0
+    },
+    {
+      "name": "random_0.5_seed17",
+      "method": "random",
+      "ratio": 0.5,
+      "seed": 17
+    },
+    {
+      "name": "random_0.5_seed42",
+      "method": "random",
+      "ratio": 0.5,
+      "seed": 42
+    },
+    {
+      "name": "random_0.5_seed255",
+      "method": "random",
+      "ratio": 0.5,
+      "seed": 255
+    },
+    {
+      "name": "uniform_0.25",
+      "method": "uniform",
+      "ratio": 0.25,
+      "seed": 0
+    },
+    {
+      "name": "random_0.25_seed17",
+      "method": "random",
+      "ratio": 0.25,
+      "seed": 17
+    },
+    {
+      "name": "random_0.25_seed42",
+      "method": "random",
+      "ratio": 0.25,
+      "seed": 42
+    },
+    {
+      "name": "random_0.25_seed255",
+      "method": "random",
+      "ratio": 0.25,
+      "seed": 255
+    },
+    {
+      "name": "uniform_0.1",
+      "method": "uniform",
+      "ratio": 0.1,
+      "seed": 0
+    },
+    {
+      "name": "random_0.1_seed17",
+      "method": "random",
+      "ratio": 0.1,
+      "seed": 17
+    },
+    {
+      "name": "random_0.1_seed42",
+      "method": "random",
+      "ratio": 0.1,
+      "seed": 42
+    },
+    {
+      "name": "random_0.1_seed255",
+      "method": "random",
+      "ratio": 0.1,
+      "seed": 255
+    }
+  ],
+  "full_frozen_sample_sha256": "8a026c31547abb1b9c914d4b4591267c917524f05dfcb778ee6cb10b842c3d99",
+  "evaluated_questions": [
+    {
+      "video_id": "2879",
+      "question_id": "12.0",
+      "question_type": "location",
+      "timestamp (s)": 8.8,
+      "question": "where is the bar?",
+      "correct_answer": "on the right side ahead"
+    },
+    {
+      "video_id": "4246",
+      "question_id": "5.0",
+      "question_type": "direction",
+      "timestamp (s)": 3.8,
+      "question": "which side of the street has the argos store?",
+      "correct_answer": "on the right side of the street"
+    },
+    {
+      "video_id": "2798",
+      "question_id": "14.0",
+      "question_type": "location",
+      "timestamp (s)": 8.8,
+      "question": "where is the golconda information sign to the archway?",
+      "correct_answer": "to the right of the archway"
+    },
+    {
+      "video_id": "102",
+      "question_id": "8.0",
+      "question_type": "direction",
+      "timestamp (s)": 5.5,
+      "question": "which turn should i take to get to best buy from here?",
+      "correct_answer": "a right turn"
+    },
+    {
+      "video_id": "234",
+      "question_id": "12.0",
+      "question_type": "direction",
+      "timestamp (s)": 8.8,
+      "question": "which store is located along the way on the right side?",
+      "correct_answer": "staple office"
+    },
+    {
+      "video_id": "4410",
+      "question_id": "5.2",
+      "question_type": "location",
+      "timestamp (s)": 1.1,
+      "question": "what notable places of interest are visible ?",
+      "correct_answer": "midland"
+    },
+    {
+      "video_id": "2688",
+      "question_id": "1.2",
+      "question_type": "location",
+      "timestamp (s)": 1.2,
+      "question": "where can i go to the nectar gardens?",
+      "correct_answer": "make a u-turn and return and will be on your right"
+    },
+    {
+      "video_id": "2512",
+      "question_id": "6.0",
+      "question_type": "intention reasoning",
+      "timestamp (s)": 5.5,
+      "question": "which vehicle has the license plate ts 07 gm 3289?",
+      "correct_answer": "motorcyclea between two cars in front of me"
+    },
+    {
+      "video_id": "2432",
+      "question_id": "15.0",
+      "question_type": "description",
+      "timestamp (s)": 7.8,
+      "question": "what's the license plate on the car in front?",
+      "correct_answer": "ts07es8675"
+    },
+    {
+      "video_id": "2452",
+      "question_id": "11.0",
+      "question_type": "location",
+      "timestamp (s)": 7.2,
+      "question": "which clinic has the emergency services ?",
+      "correct_answer": "dr. venus"
+    },
+    {
+      "video_id": "4297",
+      "question_id": "7.0",
+      "question_type": "direction",
+      "timestamp (s)": 5.5,
+      "question": "when driving through this area, which direction should i follow to reach the great northern multi-storey ?",
+      "correct_answer": "straight ahead"
+    },
+    {
+      "video_id": "2599",
+      "question_id": "3.0",
+      "question_type": "intention reasoning",
+      "timestamp (s)": 3.8,
+      "question": "which contact numbers for the water supply service on the truck next to me?",
+      "correct_answer": "9059175708, 8099994248"
+    },
+    {
+      "video_id": "2758",
+      "question_id": "2.0",
+      "question_type": "description",
+      "timestamp (s)": 2.2,
+      "question": "which advertisement features a person playing a guitar?",
+      "correct_answer": "zenith"
+    },
+    {
+      "video_id": "11",
+      "question_id": "15.2",
+      "question_type": "intention reasoning",
+      "timestamp (s)": 2.5,
+      "question": "if i need to make a stop for both a car wash and a snack, can i find both services nearby?",
+      "correct_answer": "no"
+    },
+    {
+      "video_id": "2896",
+      "question_id": "5.0",
+      "question_type": "intention reasoning",
+      "timestamp (s)": 3.8,
+      "question": "which vehicles should i be cautious about when i approach the srikara hospital billboard?",
+      "correct_answer": "i should be cautious about the red bus, the yellow bus, and the blue truck"
+    },
+    {
+      "video_id": "1000",
+      "question_id": "7.2",
+      "question_type": "description",
+      "timestamp (s)": 2.1,
+      "question": "what shops are there along the road?",
+      "correct_answer": "letters & wraps"
+    },
+    {
+      "video_id": "1000",
+      "question_id": "10.0",
+      "question_type": "location",
+      "timestamp (s)": 7.2,
+      "question": "which store can i expect to find luxury bathroom products?",
+      "correct_answer": "the store with the toto sign"
+    },
+    {
+      "video_id": "2373",
+      "question_id": "1.0",
+      "question_type": "description",
+      "timestamp (s)": 2.2,
+      "question": "what is the registration number of the white motor cab?",
+      "correct_answer": "ts07ua9722"
+    },
+    {
+      "video_id": "2555",
+      "question_id": "13.2",
+      "question_type": "others",
+      "timestamp (s)": 2.4,
+      "question": "what type of store is value mart?",
+      "correct_answer": "not found"
+    },
+    {
+      "video_id": "2487",
+      "question_id": "5.0",
+      "question_type": "others",
+      "timestamp (s)": 3.8,
+      "question": "which vehicle has the license plate ts 08 ec 8631 and what brand is it?",
+      "correct_answer": "the white car, hyundai"
+    },
+    {
+      "video_id": "2827",
+      "question_id": "9.0",
+      "question_type": "description",
+      "timestamp (s)": 7.2,
+      "question": "which product is being advertised on the large billboard and what is its key feature?",
+      "correct_answer": "shree xtra 550, next gen 3x ribbed bars"
+    },
+    {
+      "video_id": "2405",
+      "question_id": "14.0",
+      "question_type": "description",
+      "timestamp (s)": 8.8,
+      "question": "what is the model year of the truck ?",
+      "correct_answer": "eicher 2018"
+    },
+    {
+      "video_id": "366",
+      "question_id": "14.0",
+      "question_type": "description",
+      "timestamp (s)": 8.8,
+      "question": "which store am  i about to enter?",
+      "correct_answer": "sprouts farmers market"
+    },
+    {
+      "video_id": "2850",
+      "question_id": "1.0",
+      "question_type": "intention reasoning",
+      "timestamp (s)": 2.2,
+      "question": "what is the speed limit, and are there any traffic rules ?",
+      "correct_answer": "the speed limit is 40, and you must follow traffic rules as indicated by cyberabad traffic police"
+    },
+    {
+      "video_id": "2468",
+      "question_id": "10.0",
+      "question_type": "direction",
+      "timestamp (s)": 7.2,
+      "question": "where is the store related to antique art furniture?",
+      "correct_answer": "on the left side of the street"
+    },
+    {
+      "video_id": "19",
+      "question_id": "3.0",
+      "question_type": "direction",
+      "timestamp (s)": 4.3,
+      "question": "if i want to go to cava, on which side of the street should i look for it?",
+      "correct_answer": "the right side"
+    },
+    {
+      "video_id": "4313",
+      "question_id": "6.0",
+      "question_type": "description",
+      "timestamp (s)": 5.5,
+      "question": "what is the speed limit on this road?",
+      "correct_answer": "50"
+    },
+    {
+      "video_id": "2607",
+      "question_id": "14.0",
+      "question_type": "others",
+      "timestamp (s)": 8.8,
+      "question": "which car has the license plate ts09ey0477 and is directly ahead of me while waiting at the traffic light?",
+      "correct_answer": "the white car in the middle lane"
+    },
+    {
+      "video_id": "34",
+      "question_id": "3.0",
+      "question_type": "location",
+      "timestamp (s)": 3.8,
+      "question": "where is hercules welding & boiler works inc. located ?",
+      "correct_answer": "900 meeker ave bklyn ny 11222"
+    },
+    {
+      "video_id": "4451",
+      "question_id": "2.0",
+      "question_type": "description",
+      "timestamp (s)": 2.2,
+      "question": "which color is the traffic light showing for my direction?",
+      "correct_answer": "green"
+    },
+    {
+      "video_id": "4366",
+      "question_id": "14.1",
+      "question_type": "direction",
+      "timestamp (s)": 8.8,
+      "question": "which direction should i head after passing the apollo theater to watch the show 'h'?",
+      "correct_answer": "turn right, continue straight ahead to reach jamie"
+    },
+    {
+      "video_id": "2636",
+      "question_id": "10.0",
+      "question_type": "location",
+      "timestamp (s)": 7.3,
+      "question": "what is the nearby eye hospital, and how can i get there from here?",
+      "correct_answer": "maxi vision, head towards the left side of the road"
+    },
+    {
+      "video_id": "4252",
+      "question_id": "3.0",
+      "question_type": "direction",
+      "timestamp (s)": 3.8,
+      "question": "which direction should i go to find the blues kitchen for some barbeque?",
+      "correct_answer": "you should head towards the blues kitchen on your left"
+    },
+    {
+      "video_id": "4397",
+      "question_id": "3.0",
+      "question_type": "location",
+      "timestamp (s)": 3.8,
+      "question": "where can i find a place to eat seafood?",
+      "correct_answer": "lobsterpot"
+    },
+    {
+      "video_id": "2631",
+      "question_id": "6.2",
+      "question_type": "others",
+      "timestamp (s)": 7.8,
+      "question": "which vehicles in the traffic have visible license plates, and what are those numbers?",
+      "correct_answer": "the white car ,the black car and the motorcycle, ts09ev0477 ,ts09ez9733 and ts15es8655"
+    },
+    {
+      "video_id": "2631",
+      "question_id": "1.2",
+      "question_type": "description",
+      "timestamp (s)": 7.8,
+      "question": "which license plates can i see?",
+      "correct_answer": "ts09ev0477 ,ts09ez9733 and ts15es8655"
+    },
+    {
+      "video_id": "11",
+      "question_id": "8.1",
+      "question_type": "description",
+      "timestamp (s)": 6.5,
+      "question": "what special offer is advertised here?",
+      "correct_answer": "gas sale"
+    },
+    {
+      "video_id": "2374",
+      "question_id": "10.0",
+      "question_type": "location",
+      "timestamp (s)": 7.2,
+      "question": "where is the jaguar - motors located?",
+      "correct_answer": "to the left of the traffic"
+    },
+    {
+      "video_id": "4299",
+      "question_id": "10.0",
+      "question_type": "description",
+      "timestamp (s)": 7.2,
+      "question": "what does the billboard say on the van in front of me?",
+      "correct_answer": "kew electrical"
+    },
+    {
+      "video_id": "2844",
+      "question_id": "7.0",
+      "question_type": "direction",
+      "timestamp (s)": 5.5,
+      "question": "which way do i need to go to get to gowtham model school?",
+      "correct_answer": "locate the school sign on the left side and head towards it"
+    },
+    {
+      "video_id": "2460",
+      "question_id": "13.0",
+      "question_type": "direction",
+      "timestamp (s)": 8.8,
+      "question": "where should i go to visit pesari's electro hub?",
+      "correct_answer": "to the left side of the road"
+    },
+    {
+      "video_id": "41",
+      "question_id": "1.0",
+      "question_type": "direction",
+      "timestamp (s)": 3.8,
+      "question": "which direction should i be cautious of school children?",
+      "correct_answer": "ahead"
+    },
+    {
+      "video_id": "2999",
+      "question_id": "10.0",
+      "question_type": "intention reasoning",
+      "timestamp (s)": 7.2,
+      "question": "how can i get to subsubst-9?",
+      "correct_answer": "follow the arrow pointing to subsubst-9"
+    },
+    {
+      "video_id": "4018",
+      "question_id": "3.0",
+      "question_type": "description",
+      "timestamp (s)": 3.8,
+      "question": "what event is happening according to the advertisement featuring the party starts...?",
+      "correct_answer": "some fashion event"
+    },
+    {
+      "video_id": "4241",
+      "question_id": "11.0",
+      "question_type": "location",
+      "timestamp (s)": 7.2,
+      "question": "which cafes are visible along this street?",
+      "correct_answer": "cafe benjamin and noam cafe"
+    },
+    {
+      "video_id": "2487",
+      "question_id": "13.2",
+      "question_type": "intention reasoning",
+      "timestamp (s)": 0.2,
+      "question": "what should i be cautious of  ?",
+      "correct_answer": "not found"
+    },
+    {
+      "video_id": "5027",
+      "question_id": "7.0",
+      "question_type": "direction",
+      "timestamp (s)": 5.5,
+      "question": "where should i go to follow j f kennedy blvd?",
+      "correct_answer": "go straight ahead and turn left"
+    },
+    {
+      "video_id": "2628",
+      "question_id": "3.0",
+      "question_type": "direction",
+      "timestamp (s)": 3.8,
+      "question": "which way should i head to find stress relief products?",
+      "correct_answer": "head towards vaporin stress out"
+    },
+    {
+      "video_id": "234",
+      "question_id": "5.0",
+      "question_type": "location",
+      "timestamp (s)": 3.8,
+      "question": "where is the 'bob's discount furniture' store located?",
+      "correct_answer": "at 150"
+    },
+    {
+      "video_id": "2671",
+      "question_id": "4.1",
+      "question_type": "location",
+      "timestamp (s)": 2.8,
+      "question": "where is the nearest bank i could visit for some financial transactions?",
+      "correct_answer": "the nearest bank is sbi (state bank of india)"
+    },
+    {
+      "video_id": "34",
+      "question_id": "9.0",
+      "question_type": "description",
+      "timestamp (s)": 7.2,
+      "question": "during which hours is the bus lane enforced on this street?",
+      "correct_answer": "6am - 9am and 4pm - 7pm"
+    },
+    {
+      "video_id": "4065",
+      "question_id": "4.0",
+      "question_type": "intention reasoning",
+      "timestamp (s)": 3.8,
+      "question": "where should i contact to hire event furniture from the 'hire it' truck?",
+      "correct_answer": "www.hireit-eventfurniture.com"
+    },
+    {
+      "video_id": "4631",
+      "question_id": "1.0",
+      "question_type": "location",
+      "timestamp (s)": 2.2,
+      "question": "where does the bus tour go?",
+      "correct_answer": "london"
+    },
+    {
+      "video_id": "2460",
+      "question_id": "2.0",
+      "question_type": "description",
+      "timestamp (s)": 2.2,
+      "question": "which brand has an advertisement featuring a car on the billboard?",
+      "correct_answer": "ford"
+    },
+    {
+      "video_id": "2663",
+      "question_id": "8.0",
+      "question_type": "location",
+      "timestamp (s)": 5.5,
+      "question": "which business has modern works?",
+      "correct_answer": "devi sri modern works"
+    },
+    {
+      "video_id": "2990",
+      "question_id": "14.0",
+      "question_type": "location",
+      "timestamp (s)": 8.8,
+      "question": "which shop on this street tiffins and meals?",
+      "correct_answer": "maharaja tiffins & chat"
+    },
+    {
+      "video_id": "2012",
+      "question_id": "5.0",
+      "question_type": "description",
+      "timestamp (s)": 4.2,
+      "question": "what is the type and color of the vehicle with the license plate ts07eh7579?",
+      "correct_answer": "white hatchback"
+    },
+    {
+      "video_id": "122",
+      "question_id": "7.0",
+      "question_type": "location",
+      "timestamp (s)": 5.5,
+      "question": "which street am i on right now?",
+      "correct_answer": "w 20 st"
+    },
+    {
+      "video_id": "4509",
+      "question_id": "6.2",
+      "question_type": "description",
+      "timestamp (s)": 0.2,
+      "question": "which type of waste solutions does o'hara edible oils company seem to offer?",
+      "correct_answer": "i can't find it"
+    },
+    {
+      "video_id": "366",
+      "question_id": "11.0",
+      "question_type": "intention reasoning",
+      "timestamp (s)": 7.2,
+      "question": "what shopping carts are available?",
+      "correct_answer": "near the right side in the parking lot"
+    },
+    {
+      "video_id": "34",
+      "question_id": "11.0",
+      "question_type": "intention reasoning",
+      "timestamp (s)": 7.2,
+      "question": "which company should i contact if i need welding or boiler work?",
+      "correct_answer": "hercules welding & boiler works, inc"
+    },
+    {
+      "video_id": "4751",
+      "question_id": "11.0",
+      "question_type": "intention reasoning",
+      "timestamp (s)": 7.2,
+      "question": "which company offers the hop-on, hop-off bus service i see, and where can i find out more information about them?",
+      "correct_answer": "original tour"
+    },
+    {
+      "video_id": "4643",
+      "question_id": "14.0",
+      "question_type": "intention reasoning",
+      "timestamp (s)": 8.8,
+      "question": "what are the license plates of the car directly in front of me?",
+      "correct_answer": "kle 772"
+    },
+    {
+      "video_id": "2452",
+      "question_id": "9.0",
+      "question_type": "description",
+      "timestamp (s)": 7.2,
+      "question": "what is the car with the license plate ts07en4732?",
+      "correct_answer": "a red suzuki swift car"
+    },
+    {
+      "video_id": "4409",
+      "question_id": "13.0",
+      "question_type": "location",
+      "timestamp (s)": 8.8,
+      "question": "where can i park my car?",
+      "correct_answer": "p (parking sign)"
+    },
+    {
+      "video_id": "19",
+      "question_id": "2.0",
+      "question_type": "description",
+      "timestamp (s)": 2.5,
+      "question": "which coffee shop is on the right side of the street?",
+      "correct_answer": "gregorys coffee"
+    },
+    {
+      "video_id": "2607",
+      "question_id": "3.0",
+      "question_type": "description",
+      "timestamp (s)": 3.8,
+      "question": "which plywood company is it?",
+      "correct_answer": "austinplywood"
+    },
+    {
+      "video_id": "4639",
+      "question_id": "2.0",
+      "question_type": "description",
+      "timestamp (s)": 2.2,
+      "question": "which company operates the red buses on this road?",
+      "correct_answer": "london united"
+    },
+    {
+      "video_id": "2868",
+      "question_id": "14.0",
+      "question_type": "intention reasoning",
+      "timestamp (s)": 8.8,
+      "question": "which bus company does the bus on the right belong to?",
+      "correct_answer": "orange"
+    },
+    {
+      "video_id": "2454",
+      "question_id": "1.0",
+      "question_type": "location",
+      "timestamp (s)": 2.2,
+      "question": "which building has the fitness center in it?",
+      "correct_answer": "the building with the sign cloud fitness"
+    },
+    {
+      "video_id": "4410",
+      "question_id": "5.3",
+      "question_type": "location",
+      "timestamp (s)": 7.2,
+      "question": "what notable places of interest are visible ?",
+      "correct_answer": "wok&go"
+    },
+    {
+      "video_id": "2879",
+      "question_id": "11.0",
+      "question_type": "others",
+      "timestamp (s)": 7.2,
+      "question": "how many vehicles ahead have the license plate starting with the code ts08?",
+      "correct_answer": "one"
+    },
+    {
+      "video_id": "3",
+      "question_id": "8.0",
+      "question_type": "location",
+      "timestamp (s)": 6.5,
+      "question": "which street am i on?",
+      "correct_answer": "on 4 av"
+    },
+    {
+      "video_id": "4252",
+      "question_id": "8.0",
+      "question_type": "description",
+      "timestamp (s)": 5.5,
+      "question": "what services do the vans with colas rail and bidfood provide?",
+      "correct_answer": "rail infrastructure services and bidfood delivers food"
+    },
+    {
+      "video_id": "4588",
+      "question_id": "13.2",
+      "question_type": "location",
+      "timestamp (s)": 0.2,
+      "question": "where should i go to look for high street fashion?",
+      "correct_answer": "i can't find it"
+    },
+    {
+      "video_id": "2767",
+      "question_id": "5.0",
+      "question_type": "intention reasoning",
+      "timestamp (s)": 3.8,
+      "question": "where cshows information about the red ribbon run event?",
+      "correct_answer": "on the bus advertisements"
+    },
+    {
+      "video_id": "4631",
+      "question_id": "7.0",
+      "question_type": "location",
+      "timestamp (s)": 1.2,
+      "question": "where can i catch the hop-on hop-off tour bus to explore the city?",
+      "correct_answer": "the original tour bus"
+    },
+    {
+      "video_id": "4409",
+      "question_id": "9.0",
+      "question_type": "description",
+      "timestamp (s)": 7.2,
+      "question": "which store in this area seems to have completed recent saless?",
+      "correct_answer": "ony"
+    },
+    {
+      "video_id": "2457",
+      "question_id": "2.0",
+      "question_type": "direction",
+      "timestamp (s)": 2.2,
+      "question": "which direction should i head to find the arabian restaurant?",
+      "correct_answer": "left"
+    },
+    {
+      "video_id": "4643",
+      "question_id": "12.0",
+      "question_type": "description",
+      "timestamp (s)": 8.8,
+      "question": "what does the 16 bus stop sign indicate about its service area or route options?",
+      "correct_answer": "indicate the designation of a specific bus route or nearest stop"
+    },
+    {
+      "video_id": "4418",
+      "question_id": "1.1",
+      "question_type": "description",
+      "timestamp (s)": 2.2,
+      "question": "what is written on the back of the truck in front of me?",
+      "correct_answer": "xtratherm"
+    },
+    {
+      "video_id": "2505",
+      "question_id": "7.0",
+      "question_type": "others",
+      "timestamp (s)": 5.5,
+      "question": "what type of store is shiva sai and what can i expect to find there?",
+      "correct_answer": "a fancy and general store that sells a variety of everyday items"
+    },
+    {
+      "video_id": "4738",
+      "question_id": "4.0",
+      "question_type": "location",
+      "timestamp (s)": 3.8,
+      "question": "which building can i find the downside fisher youth club in?",
+      "correct_answer": "the brick building on the right"
+    },
+    {
+      "video_id": "2004",
+      "question_id": "5.0",
+      "question_type": "description",
+      "timestamp (s)": 4.2,
+      "question": "which side of the road is the ghmc signboard located on?",
+      "correct_answer": "the right side"
+    },
+    {
+      "video_id": "2550",
+      "question_id": "8.2",
+      "question_type": "intention reasoning",
+      "timestamp (s)": 5.1,
+      "question": "where can i find out more about the daily food offers ?",
+      "correct_answer": "bhavani"
+    },
+    {
+      "video_id": "2551",
+      "question_id": "5.0",
+      "question_type": "location",
+      "timestamp (s)": 3.8,
+      "question": "where is a peps mattress store on this street?",
+      "correct_answer": "next to king koil"
+    },
+    {
+      "video_id": "11",
+      "question_id": "10.1",
+      "question_type": "location",
+      "timestamp (s)": 8.5,
+      "question": "where can i get my car washed around here?",
+      "correct_answer": "at the place with the car wash sign"
+    },
+    {
+      "video_id": "2468",
+      "question_id": "6.0",
+      "question_type": "location",
+      "timestamp (s)": 5.5,
+      "question": "where is the san oto family dhaba building?",
+      "correct_answer": "right next to the building with the casa sign"
+    },
+    {
+      "video_id": "2317",
+      "question_id": "2.0",
+      "question_type": "description",
+      "timestamp (s)": 2.2,
+      "question": "what is the registration number of the uber cab in front of me?",
+      "correct_answer": "ts07uc1400"
+    },
+    {
+      "video_id": "4509",
+      "question_id": "12.0",
+      "question_type": "intention reasoning",
+      "timestamp (s)": 8.8,
+      "question": "which company do the maintenance and construction vans belong to, and what kind of work might they be performing in this area based on the text?",
+      "correct_answer": "sedona civils, performing street lighting and civil engineering work"
+    },
+    {
+      "video_id": "5184",
+      "question_id": "1.0",
+      "question_type": "direction",
+      "timestamp (s)": 2.2,
+      "question": "where should i turn?",
+      "correct_answer": "turn right"
+    },
+    {
+      "video_id": "4065",
+      "question_id": "9.0",
+      "question_type": "intention reasoning",
+      "timestamp (s)": 7.2,
+      "question": "which company provides inspiring event furniture?",
+      "correct_answer": "hire it"
+    },
+    {
+      "video_id": "5027",
+      "question_id": "15.0",
+      "question_type": "description",
+      "timestamp (s)": 7.8,
+      "question": "what is the exact name of the hotel i am looking for around here?",
+      "correct_answer": "courtyard marriott"
+    },
+    {
+      "video_id": "3",
+      "question_id": "9.0",
+      "question_type": "intention reasoning",
+      "timestamp (s)": 8.5,
+      "question": "where can i buy electrical and electronic products nearby?",
+      "correct_answer": "p.c. richard & son"
+    },
+    {
+      "video_id": "2550",
+      "question_id": "8.1",
+      "question_type": "intention reasoning",
+      "timestamp (s)": 5.5,
+      "question": "where can i find out more about the daily food offers ?",
+      "correct_answer": "the roll & mom's delicacy"
+    },
+    {
+      "video_id": "102",
+      "question_id": "6.0",
+      "question_type": "location",
+      "timestamp (s)": 5.5,
+      "question": "which store should i go to to buy building materials?",
+      "correct_answer": "go to the home depot"
+    },
+    {
+      "video_id": "4183",
+      "question_id": "1.0",
+      "question_type": "intention reasoning",
+      "timestamp (s)": 2.2,
+      "question": "how do i contact barry bros security?",
+      "correct_answer": "you can call 020 7262 9009"
+    },
+    {
+      "video_id": "2550",
+      "question_id": "14.0",
+      "question_type": "direction",
+      "timestamp (s)": 8.8,
+      "question": "where do i need to turn after passing escort driving school?",
+      "correct_answer": "left"
+    },
+    {
+      "video_id": "4266",
+      "question_id": "5.1",
+      "question_type": "location",
+      "timestamp (s)": 3.8,
+      "question": "where is the vegan restaurant?",
+      "correct_answer": "keren view vegan restaurant"
+    },
+    {
+      "video_id": "4218",
+      "question_id": "1.0",
+      "question_type": "direction",
+      "timestamp (s)": 2.2,
+      "question": "which way should i go for reaching trafalgar square?",
+      "correct_answer": "turn right"
+    },
+    {
+      "video_id": "4299",
+      "question_id": "12.0",
+      "question_type": "intention reasoning",
+      "timestamp (s)": 8.8,
+      "question": "how many vehicles are waiting at the red light in front of me?",
+      "correct_answer": "3"
+    },
+    {
+      "video_id": "3",
+      "question_id": "4.0",
+      "question_type": "direction",
+      "timestamp (s)": 4.5,
+      "question": "which direction do i need to follow to reach barclays center?",
+      "correct_answer": "head straight ahead"
+    },
+    {
+      "video_id": "2817",
+      "question_id": "4.0",
+      "question_type": "direction",
+      "timestamp (s)": 3.8,
+      "question": "what direction should i take to reach the american oncology institute?",
+      "correct_answer": "follow the sign indicating 3km to the right"
+    },
+    {
+      "video_id": "330",
+      "question_id": "1.0",
+      "question_type": "direction",
+      "timestamp (s)": 2.2,
+      "question": "how do i get to the nearest subway station?",
+      "correct_answer": "it is just ahead towards the black sign labeled subway"
+    },
+    {
+      "video_id": "4410",
+      "question_id": "15.0",
+      "question_type": "description",
+      "timestamp (s)": 7.8,
+      "question": "which shop is advertising a makeover?",
+      "correct_answer": "lewis's"
+    },
+    {
+      "video_id": "4746",
+      "question_id": "3.0",
+      "question_type": "description",
+      "timestamp (s)": 3.8,
+      "question": "which bus service runs on this route?",
+      "correct_answer": "a7"
+    },
+    {
+      "video_id": "2460",
+      "question_id": "1.0",
+      "question_type": "description",
+      "timestamp (s)": 2.2,
+      "question": "what is the license plate of the red mail vehicle?",
+      "correct_answer": "ap-09 y-2660"
+    },
+    {
+      "video_id": "2995",
+      "question_id": "5.0",
+      "question_type": "intention reasoning",
+      "timestamp (s)": 3.8,
+      "question": "what should i do?",
+      "correct_answer": "go slow"
+    },
+    {
+      "video_id": "4588",
+      "question_id": "6.0",
+      "question_type": "direction",
+      "timestamp (s)": 5.5,
+      "question": "which street should i take to visit the next store, and are there any pedestrian crossings nearby?",
+      "correct_answer": "take the main street, and there are pedestrian crossings right in front of the store"
+    },
+    {
+      "video_id": "2631",
+      "question_id": "1.1",
+      "question_type": "description",
+      "timestamp (s)": 0.2,
+      "question": "which license plates can i see?",
+      "correct_answer": "ts09ev0477 and ts15es8655"
+    },
+    {
+      "video_id": "4597",
+      "question_id": "11.1",
+      "question_type": "location",
+      "timestamp (s)": 4.2,
+      "question": "which store near me is associated with bob dylan?",
+      "correct_answer": "mondo scpipto"
+    },
+    {
+      "video_id": "2767",
+      "question_id": "10.1",
+      "question_type": "others",
+      "timestamp (s)": 7.2,
+      "question": "what is the main theme of the event advertised on the bus and when and where is it happening?",
+      "correct_answer": "the main theme is race against hiv, and it is happening on dec 1, 2018, at people's plaza"
+    },
+    {
+      "video_id": "4373",
+      "question_id": "4.1",
+      "question_type": "direction",
+      "timestamp (s)": 3.8,
+      "question": "which way should i go to follow the diversion?",
+      "correct_answer": "follow the rightward arrow direction"
+    },
+    {
+      "video_id": "4703",
+      "question_id": "12.0",
+      "question_type": "description",
+      "timestamp (s)": 8.8,
+      "question": "could you tell me one of the license plates in front of us?",
+      "correct_answer": "gc14 dxa"
+    },
+    {
+      "video_id": "4117",
+      "question_id": "6.0",
+      "question_type": "description",
+      "timestamp (s)": 5.5,
+      "question": "which sandwich shop is visible on the right?",
+      "correct_answer": "pomme de pain"
+    },
+    {
+      "video_id": "2758",
+      "question_id": "6.2",
+      "question_type": "direction",
+      "timestamp (s)": 0.2,
+      "question": "which direction should i head in to reach the c-at building?",
+      "correct_answer": "i can't find it"
+    },
+    {
+      "video_id": "4083",
+      "question_id": "11.0",
+      "question_type": "intention reasoning",
+      "timestamp (s)": 7.2,
+      "question": "which bus should i take to reach chiswick?",
+      "correct_answer": "70"
+    },
+    {
+      "video_id": "104",
+      "question_id": "2.0",
+      "question_type": "intention reasoning",
+      "timestamp (s)": 2.2,
+      "question": "how much does it cost to recharge air conditioning?",
+      "correct_answer": "99"
+    },
+    {
+      "video_id": "4451",
+      "question_id": "6.0",
+      "question_type": "direction",
+      "timestamp (s)": 5.5,
+      "question": "if i want to find the way toward the shop with a yellow triangle sign, where should i be headed?",
+      "correct_answer": "head straight"
+    },
+    {
+      "video_id": "2638",
+      "question_id": "13.0",
+      "question_type": "description",
+      "timestamp (s)": 8.8,
+      "question": "what is the color of the car with the license plate ap28 td 5083?",
+      "correct_answer": "grey"
+    },
+    {
+      "video_id": "2798",
+      "question_id": "7.0",
+      "question_type": "location",
+      "timestamp (s)": 5.5,
+      "question": "where is the picnic spot ?",
+      "correct_answer": "the picnic spot is located to the left"
+    },
+    {
+      "video_id": "2477",
+      "question_id": "3.0",
+      "question_type": "location",
+      "timestamp (s)": 3.8,
+      "question": "where is store with the word waseem on this road?",
+      "correct_answer": "on the right side of the road"
+    },
+    {
+      "video_id": "4720",
+      "question_id": "1.0",
+      "question_type": "others",
+      "timestamp (s)": 2.2,
+      "question": "what kind of food options does itsu offer on the storefront?",
+      "correct_answer": "sushi, rice bowls, soups, and hot noodles"
+    },
+    {
+      "video_id": "4294",
+      "question_id": "3.0",
+      "question_type": "location",
+      "timestamp (s)": 3.8,
+      "question": "which establishment should i look for to rent a car?",
+      "correct_answer": "enterprise"
+    },
+    {
+      "video_id": "102",
+      "question_id": "10.0",
+      "question_type": "location",
+      "timestamp (s)": 7.2,
+      "question": "what side of the street is the home depot located on?",
+      "correct_answer": "the left side of the street"
+    },
+    {
+      "video_id": "287",
+      "question_id": "6.2",
+      "question_type": "location",
+      "timestamp (s)": 0.5,
+      "question": "is there no parking here?",
+      "correct_answer": "no"
+    },
+    {
+      "video_id": "2663",
+      "question_id": "12.0",
+      "question_type": "description",
+      "timestamp (s)": 8.8,
+      "question": "which activity about making happiness rent-free is shown on the bulletin board?",
+      "correct_answer": "t-roc property show"
+    },
+    {
+      "video_id": "2868",
+      "question_id": "13.0",
+      "question_type": "description",
+      "timestamp (s)": 8.8,
+      "question": "what is the speed limit on this road?",
+      "correct_answer": "40"
+    },
+    {
+      "video_id": "4093",
+      "question_id": "1.0",
+      "question_type": "description",
+      "timestamp (s)": 2.2,
+      "question": "what is written on the back of the truck i am following?",
+      "correct_answer": "hire it"
+    },
+    {
+      "video_id": "2432",
+      "question_id": "4.0",
+      "question_type": "location",
+      "timestamp (s)": 3.8,
+      "question": "which branch of malabar gold & diamonds am i near?",
+      "correct_answer": "kondapur"
+    },
+    {
+      "video_id": "2830",
+      "question_id": "10.0",
+      "question_type": "location",
+      "timestamp (s)": 7.3,
+      "question": "where is the nearest store that stocks ncl light weight autoclaved bricks?",
+      "correct_answer": "it is on the left side by the large billboard"
+    },
+    {
+      "video_id": "4218",
+      "question_id": "2.0",
+      "question_type": "direction",
+      "timestamp (s)": 2.2,
+      "question": "if i'm heading towards parliament square, am i going in the right direction by continuing straight?",
+      "correct_answer": "yes"
+    },
+    {
+      "video_id": "2892",
+      "question_id": "7.0",
+      "question_type": "location",
+      "timestamp (s)": 5.5,
+      "question": "where should i head to if i need medical assistance?",
+      "correct_answer": "vijaya hospital"
+    },
+    {
+      "video_id": "2628",
+      "question_id": "5.0",
+      "question_type": "location",
+      "timestamp (s)": 3.8,
+      "question": "where is the advertisement promoting relief from headaches displayed in relation to the digital sign?",
+      "correct_answer": "to the right of the digital sign"
+    },
+    {
+      "video_id": "2634",
+      "question_id": "3.0",
+      "question_type": "description",
+      "timestamp (s)": 3.8,
+      "question": "which building has a sign with the word 'mehfil' on it?",
+      "correct_answer": "the orange building with a white sign"
+    },
+    {
+      "video_id": "4509",
+      "question_id": "9.1",
+      "question_type": "intention reasoning",
+      "timestamp (s)": 4.2,
+      "question": "which company is responsible for civil duties here?",
+      "correct_answer": "sedona civils"
+    },
+    {
+      "video_id": "2818",
+      "question_id": "10.0",
+      "question_type": "location",
+      "timestamp (s)": 7.2,
+      "question": "where is the nearest public toilet sign?",
+      "correct_answer": "it is on the right side, visible on a signpost at the edge of the sidewalk"
+    },
+    {
+      "video_id": "2460",
+      "question_id": "3.1",
+      "question_type": "description",
+      "timestamp (s)": 3.8,
+      "question": "what is the speed limit?",
+      "correct_answer": "30"
+    },
+    {
+      "video_id": "4639",
+      "question_id": "3.0",
+      "question_type": "description",
+      "timestamp (s)": 3.8,
+      "question": "what do the license plates suggest about the vehicles' possible registrations?",
+      "correct_answer": "they are registered in the uk"
+    },
+    {
+      "video_id": "2823",
+      "question_id": "13.0",
+      "question_type": "direction",
+      "timestamp (s)": 8.8,
+      "question": "where do i need to turn to reach the citizens specialty hospital?",
+      "correct_answer": "right"
+    },
+    {
+      "video_id": "2452",
+      "question_id": "2.0",
+      "question_type": "location",
+      "timestamp (s)": 2.2,
+      "question": "where is information about the services offered by dr. venus available?",
+      "correct_answer": "billboard beside the road"
+    },
+    {
+      "video_id": "4241",
+      "question_id": "15.0",
+      "question_type": "location",
+      "timestamp (s)": 7.8,
+      "question": "where can i find the oriental buffet,?",
+      "correct_answer": "on the left side of the street"
+    },
+    {
+      "video_id": "4410",
+      "question_id": "14.2",
+      "question_type": "direction",
+      "timestamp (s)": 9.8,
+      "question": "how do i get to the liverpool central metro station ?",
+      "correct_answer": "turn back and find sign m liverpool central"
+    },
+    {
+      "video_id": "2477",
+      "question_id": "15.0",
+      "question_type": "description",
+      "timestamp (s)": 7.8,
+      "question": "which bazaar is i see?",
+      "correct_answer": "china bazar"
+    },
+    {
+      "video_id": "2477",
+      "question_id": "4.0",
+      "question_type": "direction",
+      "timestamp (s)": 3.8,
+      "question": "which way should i go to shop at china bazar?",
+      "correct_answer": "toward the left"
+    },
+    {
+      "video_id": "2822",
+      "question_id": "5.0",
+      "question_type": "intention reasoning",
+      "timestamp (s)": 3.8,
+      "question": "which hospital offer specialized cancer care?",
+      "correct_answer": "american oncology institute"
+    },
+    {
+      "video_id": "4631",
+      "question_id": "5.0",
+      "question_type": "intention reasoning",
+      "timestamp (s)": 3.8,
+      "question": "how can i keep up with the tour bus if it makes a stop?",
+      "correct_answer": "use the hop-on hop-off service"
+    },
+    {
+      "video_id": "2990",
+      "question_id": "5.0",
+      "question_type": "location",
+      "timestamp (s)": 3.8,
+      "question": "which store is next to deepti?",
+      "correct_answer": "a-one"
+    },
+    {
+      "video_id": "4117",
+      "question_id": "1.0",
+      "question_type": "intention reasoning",
+      "timestamp (s)": 2.2,
+      "question": "what phone number should i call for bus driver vacancies?",
+      "correct_answer": "0800 389 9799"
+    },
+    {
+      "video_id": "2485",
+      "question_id": "6.2",
+      "question_type": "description",
+      "timestamp (s)": 4.1,
+      "question": "what advertisement i can see ?",
+      "correct_answer": "arshi"
+    },
+    {
+      "video_id": "2995",
+      "question_id": "3.0",
+      "question_type": "intention reasoning",
+      "timestamp (s)": 3.8,
+      "question": "what is the traffic rule i should follow?",
+      "correct_answer": "compul sory keep left"
+    },
+    {
+      "video_id": "2374",
+      "question_id": "1.0",
+      "question_type": "description",
+      "timestamp (s)": 2.2,
+      "question": "which vehicle in front of me is a motor cab?",
+      "correct_answer": "car with license plate number ts07uas722"
+    },
+    {
+      "video_id": "2999",
+      "question_id": "15.0",
+      "question_type": "others",
+      "timestamp (s)": 7.8,
+      "question": "how many labeled substations do i pass by ?",
+      "correct_answer": "two"
+    },
+    {
+      "video_id": "2830",
+      "question_id": "6.2",
+      "question_type": "location",
+      "timestamp (s)": 9.1,
+      "question": "where can i find promotions for haier products?",
+      "correct_answer": "on the yellow delivery truck in front of you"
+    },
+    {
+      "video_id": "4093",
+      "question_id": "14.0",
+      "question_type": "location",
+      "timestamp (s)": 8.8,
+      "question": "where can i find detailed information or services offered by the company mentioned on the truck?",
+      "correct_answer": "www.hireit-eventfurniture.com"
+    },
+    {
+      "video_id": "4268",
+      "question_id": "5.0",
+      "question_type": "direction",
+      "timestamp (s)": 3.8,
+      "question": "which direction should i take to avoid the 'no entry' sign and stay within the speed limit?",
+      "correct_answer": "take a u-turn and ensure not to exceed the speed limit of 20 mph"
+    },
+    {
+      "video_id": "2457",
+      "question_id": "11.0",
+      "question_type": "direction",
+      "timestamp (s)": 7.2,
+      "question": "which way do i need to go to reach the boutique mall mentioned on the billboard?",
+      "correct_answer": "follow the red arrow on the just for u billboard"
+    },
+    {
+      "video_id": "4018",
+      "question_id": "7.0",
+      "question_type": "direction",
+      "timestamp (s)": 5.5,
+      "question": "what bus route number should i take to get on the next bus going in this direction?",
+      "correct_answer": "94"
+    },
+    {
+      "video_id": "2634",
+      "question_id": "2.0",
+      "question_type": "description",
+      "timestamp (s)": 2.2,
+      "question": "what offer is available related to a debit card?",
+      "correct_answer": "get 6%. and me!"
+    },
+    {
+      "video_id": "4118",
+      "question_id": "8.0",
+      "question_type": "description",
+      "timestamp (s)": 5.5,
+      "question": "what business or service does the van in front of me provide?",
+      "correct_answer": "salon services"
+    },
+    {
+      "video_id": "4366",
+      "question_id": "14.2",
+      "question_type": "direction",
+      "timestamp (s)": 1.0,
+      "question": "which direction should i head after passing the apollo theater to watch the show 'h'?",
+      "correct_answer": "there is no musical here called jamie"
+    },
+    {
+      "video_id": "2767",
+      "question_id": "2.0",
+      "question_type": "description",
+      "timestamp (s)": 2.2,
+      "question": "which bus campaign is promoting awareness against hiv?",
+      "correct_answer": "red ribbon run"
+    },
+    {
+      "video_id": "4065",
+      "question_id": "2.0",
+      "question_type": "description",
+      "timestamp (s)": 2.2,
+      "question": "which company is on the white truck and what services might they offer?",
+      "correct_answer": "hire it, and they offer event furniture"
+    },
+    {
+      "video_id": "2550",
+      "question_id": "7.0",
+      "question_type": "intention reasoning",
+      "timestamp (s)": 5.5,
+      "question": "which store should i visit to get a new mobile phone?",
+      "correct_answer": "new bright mobile world"
+    },
+    {
+      "video_id": "2317",
+      "question_id": "13.0",
+      "question_type": "location",
+      "timestamp (s)": 8.8,
+      "question": "where should i go to catch a bus on this road?",
+      "correct_answer": "to the bus bay"
+    },
+    {
+      "video_id": "4410",
+      "question_id": "6.0",
+      "question_type": "intention reasoning",
+      "timestamp (s)": 5.5,
+      "question": "can i park my car next to lunchdis?",
+      "correct_answer": "yes, there are several parked cars"
+    },
+    {
+      "video_id": "4395",
+      "question_id": "4.2",
+      "question_type": "description",
+      "timestamp (s)": 8.9,
+      "question": "what is the license plate that can be seen ahead?",
+      "correct_answer": "lf63xzu"
+    },
+    {
+      "video_id": "4751",
+      "question_id": "2.0",
+      "question_type": "direction",
+      "timestamp (s)": 2.2,
+      "question": "which direction do i need to go to follow the hop-on hop-off bus route?",
+      "correct_answer": "straight"
+    },
+    {
+      "video_id": "2012",
+      "question_id": "3.0",
+      "question_type": "location",
+      "timestamp (s)": 4.2,
+      "question": "where can i find the motorcycle with the license plate mp-04 nx 4986?",
+      "correct_answer": "to the right near the tree line"
+    },
+    {
+      "video_id": "4418",
+      "question_id": "15.0",
+      "question_type": "direction",
+      "timestamp (s)": 7.8,
+      "question": "where should i go if i intend to follow the shred-it truck?",
+      "correct_answer": "left"
+    },
+    {
+      "video_id": "2671",
+      "question_id": "4.2",
+      "question_type": "location",
+      "timestamp (s)": 0.2,
+      "question": "where is the nearest bank i could visit for some financial transactions?",
+      "correct_answer": "i can't find it"
+    },
+    {
+      "video_id": "4241",
+      "question_id": "2.0",
+      "question_type": "location",
+      "timestamp (s)": 2.2,
+      "question": "where can i catch a mini cab around here?",
+      "correct_answer": "mini cabs"
+    },
+    {
+      "video_id": "4497",
+      "question_id": "4.0",
+      "question_type": "description",
+      "timestamp (s)": 3.8,
+      "question": "what is the speed limit on this road?",
+      "correct_answer": "20"
+    },
+    {
+      "video_id": "2776",
+      "question_id": "4.0",
+      "question_type": "description",
+      "timestamp (s)": 3.8,
+      "question": "what is the date and location of the red ribbon run?",
+      "correct_answer": "dec 1, 2018, people's plaza"
+    },
+    {
+      "video_id": "2663",
+      "question_id": "15.0",
+      "question_type": "location",
+      "timestamp (s)": 7.8,
+      "question": "where is the helmet world store?",
+      "correct_answer": "next to the no parking sign on the left"
+    },
+    {
+      "video_id": "4397",
+      "question_id": "9.0",
+      "question_type": "location",
+      "timestamp (s)": 7.2,
+      "question": "which building or location seems to house multiple businesses, including a coffee shop and possibly other food options?",
+      "correct_answer": "liverpool central"
+    },
+    {
+      "video_id": "4397",
+      "question_id": "5.0",
+      "question_type": "location",
+      "timestamp (s)": 3.8,
+      "question": "where can i grab a coffee around here?",
+      "correct_answer": "starbucks coffee"
+    },
+    {
+      "video_id": "4366",
+      "question_id": "12.0",
+      "question_type": "location",
+      "timestamp (s)": 8.8,
+      "question": "what company provides executive travel services?",
+      "correct_answer": "abbey travel"
+    },
+    {
+      "video_id": "2468",
+      "question_id": "4.1",
+      "question_type": "description",
+      "timestamp (s)": 3.8,
+      "question": "what is the speed limit ?",
+      "correct_answer": "30"
+    },
+    {
+      "video_id": "333",
+      "question_id": "4.0",
+      "question_type": "intention reasoning",
+      "timestamp (s)": 3.8,
+      "question": "where can i rent a van for $19.95?",
+      "correct_answer": "u-haul"
+    },
+    {
+      "video_id": "122",
+      "question_id": "14.0",
+      "question_type": "location",
+      "timestamp (s)": 8.8,
+      "question": "where can i find a place to eat nearby?",
+      "correct_answer": "look for a place with the sign pizza"
+    },
+    {
+      "video_id": "4662",
+      "question_id": "5.0",
+      "question_type": "intention reasoning",
+      "timestamp (s)": 3.8,
+      "question": "which website should i visit to get more information about the bus services?",
+      "correct_answer": "visit www.towertransit.co.uk for more information about the bus services"
+    },
+    {
+      "video_id": "4632",
+      "question_id": "6.1",
+      "question_type": "direction",
+      "timestamp (s)": 2.4,
+      "question": "where should i turn to follow the ring road?",
+      "correct_answer": "a3, a2, a13"
+    },
+    {
+      "video_id": "2770",
+      "question_id": "15.0",
+      "question_type": "others",
+      "timestamp (s)": 7.8,
+      "question": "how many vehicles ahead of me have license plates?",
+      "correct_answer": "5"
+    },
+    {
+      "video_id": "4118",
+      "question_id": "3.0",
+      "question_type": "direction",
+      "timestamp (s)": 3.8,
+      "question": "where is the diverted traffic being directed to?",
+      "correct_answer": "the diverted traffic is being directed to the left"
+    },
+    {
+      "video_id": "4433",
+      "question_id": "4.0",
+      "question_type": "location",
+      "timestamp (s)": 3.8,
+      "question": "where can i buy some ginger beer?",
+      "correct_answer": "ginger beer"
+    },
+    {
+      "video_id": "4410",
+      "question_id": "2.0",
+      "question_type": "location",
+      "timestamp (s)": 2.2,
+      "question": "where is the pub named midland, and does the pub advertise any specials?",
+      "correct_answer": "on the left, and it advertises carlsberg"
+    },
+    {
+      "video_id": "2405",
+      "question_id": "13.0",
+      "question_type": "location",
+      "timestamp (s)": 8.8,
+      "question": "which shop am i near that likely sells medical supplies?",
+      "correct_answer": "med plus"
+    },
+    {
+      "video_id": "2468",
+      "question_id": "3.0",
+      "question_type": "location",
+      "timestamp (s)": 3.8,
+      "question": "which shop is opposite \u201ccasa\u201d on the road?",
+      "correct_answer": "twins"
+    },
+    {
+      "video_id": "11",
+      "question_id": "11.0",
+      "question_type": "location",
+      "timestamp (s)": 8.5,
+      "question": "which places can i stop at for a quick snack?",
+      "correct_answer": "at the location called snack & shop"
+    },
+    {
+      "video_id": "2817",
+      "question_id": "3.0",
+      "question_type": "others",
+      "timestamp (s)": 3.8,
+      "question": "how far is it to the american oncology institute?",
+      "correct_answer": "3km"
+    },
+    {
+      "video_id": "4602",
+      "question_id": "9.0",
+      "question_type": "description",
+      "timestamp (s)": 7.2,
+      "question": "what is the bus number that goes past the area with the next store?",
+      "correct_answer": "bus number 73"
+    },
+    {
+      "video_id": "2636",
+      "question_id": "2.0",
+      "question_type": "location",
+      "timestamp (s)": 2.2,
+      "question": "which brand seems to be located near my home hub?",
+      "correct_answer": "broadridge"
+    },
+    {
+      "video_id": "4297",
+      "question_id": "15.0",
+      "question_type": "direction",
+      "timestamp (s)": 7.8,
+      "question": "which direction should i go to for visiting the building housing grant thornton?",
+      "correct_answer": "head towards the building on the right"
+    },
+    {
+      "video_id": "2631",
+      "question_id": "8.0",
+      "question_type": "description",
+      "timestamp (s)": 5.5,
+      "question": "which destinations are indicated by the electronic signboard?",
+      "correct_answer": "secunderabad, somajiguda, panjagutta"
+    },
+    {
+      "video_id": "4246",
+      "question_id": "9.0",
+      "question_type": "location",
+      "timestamp (s)": 7.2,
+      "question": "where is the nearest bus stop around here?",
+      "correct_answer": "in front of the paddy power shop"
+    },
+    {
+      "video_id": "2995",
+      "question_id": "7.0",
+      "question_type": "location",
+      "timestamp (s)": 5.5,
+      "question": "where can i find the top star store?",
+      "correct_answer": "near the left side close to the beginning"
+    },
+    {
+      "video_id": "4703",
+      "question_id": "2.0",
+      "question_type": "intention reasoning",
+      "timestamp (s)": 2.2,
+      "question": "which store should i go to for accessories for my new smartphone?",
+      "correct_answer": "carphone warehouse"
+    },
+    {
+      "video_id": "2405",
+      "question_id": "5.0",
+      "question_type": "location",
+      "timestamp (s)": 3.8,
+      "question": "which business can be found next to ganesh on this street?",
+      "correct_answer": "laxmi plywood"
+    },
+    {
+      "video_id": "2896",
+      "question_id": "1.0",
+      "question_type": "description",
+      "timestamp (s)": 2.2,
+      "question": "which school  is shown on the yellow bus?",
+      "correct_answer": "sanskriti school"
+    }
+  ],
+  "revisions": {
+    "annotation_commit": "d5d7ccd05312f2806fe6d8e8b21543b4de729eae",
+    "model_commit": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+    "video_commit": "213a1573dbf9b16539024f14caa3c4892cd8af7f"
+  },
+  "seed": 255,
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "dtype": "torch.bfloat16",
+  "video_size": {
+    "shortest_edge": 200704,
+    "longest_edge": 802816
+  },
+  "num_frames": 16,
+  "max_new_tokens": 32,
+  "prompt": "Answer the question using the video frames. Read visible scene text carefully. Give only a short direct answer, with no explanation.\nQuestion: {question}",
+  "metric_protocol": "sparsesight_metrics_v2",
+  "insertion_point": "after_full_vision_encoder_and_merger_before_LLM",
+  "uniform_policy": "row_major_spatial_bin_midpoints_per_temporal_group",
+  "random_policy": "without_replacement_per_temporal_group",
+  "budget_policy": "floor(total_visual_tokens * keep_ratio); matched temporal quotas",
+  "generation_config": {
+    "max_length": 20,
+    "max_new_tokens": null,
+    "min_length": 0,
+    "min_new_tokens": null,
+    "early_stopping": false,
+    "max_time": null,
+    "stop_strings": null,
+    "do_sample": true,
+    "num_beams": 1,
+    "use_cache": true,
+    "cache_implementation": null,
+    "cache_config": null,
+    "return_legacy_cache": null,
+    "prefill_chunk_size": null,
+    "temperature": null,
+    "top_k": null,
+    "top_p": null,
+    "min_p": null,
+    "typical_p": 1.0,
+    "epsilon_cutoff": 0.0,
+    "eta_cutoff": 0.0,
+    "repetition_penalty": 1.05,
+    "encoder_repetition_penalty": 1.0,
+    "length_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "bad_words_ids": null,
+    "renormalize_logits": false,
+    "forced_bos_token_id": null,
+    "forced_eos_token_id": null,
+    "remove_invalid_values": false,
+    "exponential_decay_length_penalty": null,
+    "suppress_tokens": null,
+    "begin_suppress_tokens": null,
+    "sequence_bias": null,
+    "token_healing": false,
+    "guidance_scale": null,
+    "watermarking_config": null,
+    "num_return_sequences": 1,
+    "output_attentions": false,
+    "output_hidden_states": false,
+    "output_scores": false,
+    "output_logits": null,
+    "return_dict_in_generate": false,
+    "pad_token_id": 151643,
+    "bos_token_id": 151643,
+    "eos_token_id": [
+      151645,
+      151643
+    ],
+    "encoder_no_repeat_ngram_size": 0,
+    "decoder_start_token_id": null,
+    "is_assistant": false,
+    "num_assistant_tokens": 20,
+    "num_assistant_tokens_schedule": "constant",
+    "assistant_confidence_threshold": 0.4,
+    "prompt_lookup_num_tokens": null,
+    "max_matching_ngram_size": null,
+    "assistant_early_exit": null,
+    "assistant_lookbehind": 10,
+    "target_lookbehind": 10,
+    "disable_compile": false,
+    "low_memory": null,
+    "penalty_alpha": null,
+    "dola_layers": null,
+    "diversity_penalty": 0.0,
+    "num_beam_groups": 1,
+    "constraints": null,
+    "force_words_ids": null,
+    "_from_model_config": false,
+    "transformers_version": "4.57.1"
+  },
+  "packages": {
+    "torch": "2.7.1+cu128",
+    "torchvision": "0.22.1+cu128",
+    "transformers": "4.57.1",
+    "huggingface-hub": "0.36.2",
+    "accelerate": "1.10.1",
+    "decord": "0.6.0",
+    "rapidfuzz": "3.14.1",
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "opencv-python-headless": "4.11.0.86"
+  }
+}

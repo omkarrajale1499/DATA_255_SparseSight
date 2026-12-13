@@ -1,0 +1,30 @@
+[
+  {
+    "frames": 16,
+    "video_id": "4644",
+    "question_id": "4.2",
+    "gpu": "NVIDIA A100-SXM4-40GB",
+    "prediction": "left"
+  },
+  {
+    "frames": 16,
+    "video_id": "4121",
+    "question_id": "5.0",
+    "gpu": "NVIDIA A100-SXM4-40GB",
+    "prediction": "Go-Ahead"
+  },
+  {
+    "frames": 32,
+    "video_id": "4644",
+    "question_id": "4.2",
+    "gpu": "NVIDIA A100-SXM4-40GB",
+    "prediction": "left"
+  },
+  {
+    "frames": 32,
+    "video_id": "4121",
+    "question_id": "5.0",
+    "gpu": "NVIDIA A100-SXM4-40GB",
+    "prediction": "GO-AHEAD LONDON"
+  }
+]

@@ -1,0 +1,63 @@
+{
+  "stage": "temporal_dev_v4",
+  "n_questions": 200,
+  "keep_ratios": [
+    0.5,
+    0.25,
+    0.1
+  ],
+  "random_seeds": [
+    17,
+    42,
+    255
+  ],
+  "temporal_variants": [
+    "patch",
+    "frame_first",
+    "frame_none"
+  ],
+  "conditions": [
+    "unpruned",
+    "uniform_0.5",
+    "random_0.5_seed17",
+    "random_0.5_seed42",
+    "random_0.5_seed255",
+    "temporal_patch_0.5",
+    "temporal_frame_first_0.5",
+    "temporal_frame_none_0.5",
+    "uniform_0.25",
+    "random_0.25_seed17",
+    "random_0.25_seed42",
+    "random_0.25_seed255",
+    "temporal_patch_0.25",
+    "temporal_frame_first_0.25",
+    "temporal_frame_none_0.25",
+    "uniform_0.1",
+    "random_0.1_seed17",
+    "random_0.1_seed42",
+    "random_0.1_seed255",
+    "temporal_patch_0.1",
+    "temporal_frame_first_0.1",
+    "temporal_frame_none_0.1"
+  ],
+  "config_hash": "a27fb8fd",
+  "gpu": "NVIDIA L4",
+  "video_backend": "decord",
+  "frozen_sample_sha256": "8a026c31547abb1b9c914d4b4591267c917524f05dfcb778ee6cb10b842c3d99",
+  "revisions": {
+    "annotation_commit": "d5d7ccd05312f2806fe6d8e8b21543b4de729eae",
+    "model_commit": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+    "video_commit": "213a1573dbf9b16539024f14caa3c4892cd8af7f"
+  },
+  "prompt": "Answer the question using the video frames. Read visible scene text carefully. Give only a short direct answer, with no explanation.\nQuestion: {question}",
+  "insertion_point": "after_full_vision_encoder_and_merger_before_LLM",
+  "novelty": "1 - cosine(post-merger feature, same position previous 2-frame group)",
+  "packages": {
+    "torch": "2.14.1+cu130",
+    "transformers": "4.57.1",
+    "huggingface-hub": "0.36.2",
+    "accelerate": "1.10.1",
+    "rapidfuzz": "3.14.1"
+  },
+  "timing_note": "single-pass, informational only; reportable timings come from the RTX 5090 runs"
+}

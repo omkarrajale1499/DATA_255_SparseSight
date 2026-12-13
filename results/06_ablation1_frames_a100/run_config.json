@@ -1,0 +1,59 @@
+{
+  "stage": "ablation1_v6",
+  "split": "test",
+  "n_questions": 600,
+  "frame_arms": [
+    16,
+    32
+  ],
+  "budgets": [
+    2016,
+    806
+  ],
+  "methods": [
+    "patch",
+    "random"
+  ],
+  "random_seeds": [
+    17,
+    42,
+    255
+  ],
+  "conditions": [
+    "f16_unpruned",
+    "f16_patch_b2016",
+    "f16_random_b2016_s17",
+    "f16_random_b2016_s42",
+    "f16_random_b2016_s255",
+    "f16_patch_b806",
+    "f16_random_b806_s17",
+    "f16_random_b806_s42",
+    "f16_random_b806_s255",
+    "f32_unpruned",
+    "f32_patch_b2016",
+    "f32_random_b2016_s17",
+    "f32_random_b2016_s42",
+    "f32_random_b2016_s255",
+    "f32_patch_b806",
+    "f32_random_b806_s17",
+    "f32_random_b806_s42",
+    "f32_random_b806_s255"
+  ],
+  "annotation_sha256": "94ac41cf42dc31b5f6f5b2fdd06b1c20c53b51d9d8623c411ef3cf193eaadd0e",
+  "config_hash": "409d9bfe",
+  "gpu": "NVIDIA A100-SXM4-40GB",
+  "video_backend": "decord",
+  "revisions": {
+    "annotation_commit": "d5d7ccd05312f2806fe6d8e8b21543b4de729eae",
+    "model_commit": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+    "video_commit": "213a1573dbf9b16539024f14caa3c4892cd8af7f"
+  },
+  "prompt": "Answer the question using the video frames. Read visible scene text carefully. Give only a short direct answer, with no explanation.\nQuestion: {question}",
+  "budget_rule": "ratio = (B + 0.5) / total tokens of the arm -> exactly B kept",
+  "packages": {
+    "torch": "2.14.1+cu130",
+    "transformers": "4.57.1",
+    "huggingface-hub": "0.36.2",
+    "accelerate": "1.10.1"
+  }
+}

@@ -1,0 +1,111 @@
+condition,question_type,n,exact_match
+random_0.1_seed17,description,55,0.18181818181818182
+random_0.1_seed17,direction,37,0.10810810810810811
+random_0.1_seed17,intention reasoning,34,0.08823529411764706
+random_0.1_seed17,location,63,0.047619047619047616
+random_0.1_seed17,others,11,0.09090909090909091
+random_0.1_seed255,description,55,0.12727272727272726
+random_0.1_seed255,direction,37,0.08108108108108109
+random_0.1_seed255,intention reasoning,34,0.08823529411764706
+random_0.1_seed255,location,63,0.09523809523809523
+random_0.1_seed255,others,11,0.0
+random_0.1_seed42,description,55,0.18181818181818182
+random_0.1_seed42,direction,37,0.08108108108108109
+random_0.1_seed42,intention reasoning,34,0.11764705882352941
+random_0.1_seed42,location,63,0.07936507936507936
+random_0.1_seed42,others,11,0.09090909090909091
+random_0.25_seed17,description,55,0.23636363636363636
+random_0.25_seed17,direction,37,0.10810810810810811
+random_0.25_seed17,intention reasoning,34,0.11764705882352941
+random_0.25_seed17,location,63,0.07936507936507936
+random_0.25_seed17,others,11,0.09090909090909091
+random_0.25_seed255,description,55,0.2545454545454545
+random_0.25_seed255,direction,37,0.08108108108108109
+random_0.25_seed255,intention reasoning,34,0.11764705882352941
+random_0.25_seed255,location,63,0.1111111111111111
+random_0.25_seed255,others,11,0.09090909090909091
+random_0.25_seed42,description,55,0.23636363636363636
+random_0.25_seed42,direction,37,0.10810810810810811
+random_0.25_seed42,intention reasoning,34,0.08823529411764706
+random_0.25_seed42,location,63,0.09523809523809523
+random_0.25_seed42,others,11,0.09090909090909091
+random_0.5_seed17,description,55,0.3090909090909091
+random_0.5_seed17,direction,37,0.08108108108108109
+random_0.5_seed17,intention reasoning,34,0.14705882352941177
+random_0.5_seed17,location,63,0.09523809523809523
+random_0.5_seed17,others,11,0.09090909090909091
+random_0.5_seed255,description,55,0.3090909090909091
+random_0.5_seed255,direction,37,0.08108108108108109
+random_0.5_seed255,intention reasoning,34,0.14705882352941177
+random_0.5_seed255,location,63,0.09523809523809523
+random_0.5_seed255,others,11,0.09090909090909091
+random_0.5_seed42,description,55,0.2909090909090909
+random_0.5_seed42,direction,37,0.08108108108108109
+random_0.5_seed42,intention reasoning,34,0.14705882352941177
+random_0.5_seed42,location,63,0.1111111111111111
+random_0.5_seed42,others,11,0.0
+temporal_frame_first_0.1,description,55,0.10909090909090909
+temporal_frame_first_0.1,direction,37,0.08108108108108109
+temporal_frame_first_0.1,intention reasoning,34,0.0
+temporal_frame_first_0.1,location,63,0.047619047619047616
+temporal_frame_first_0.1,others,11,0.09090909090909091
+temporal_frame_first_0.25,description,55,0.18181818181818182
+temporal_frame_first_0.25,direction,37,0.08108108108108109
+temporal_frame_first_0.25,intention reasoning,34,0.058823529411764705
+temporal_frame_first_0.25,location,63,0.09523809523809523
+temporal_frame_first_0.25,others,11,0.09090909090909091
+temporal_frame_first_0.5,description,55,0.23636363636363636
+temporal_frame_first_0.5,direction,37,0.08108108108108109
+temporal_frame_first_0.5,intention reasoning,34,0.14705882352941177
+temporal_frame_first_0.5,location,63,0.09523809523809523
+temporal_frame_first_0.5,others,11,0.09090909090909091
+temporal_frame_none_0.1,description,55,0.12727272727272726
+temporal_frame_none_0.1,direction,37,0.08108108108108109
+temporal_frame_none_0.1,intention reasoning,34,0.029411764705882353
+temporal_frame_none_0.1,location,63,0.07936507936507936
+temporal_frame_none_0.1,others,11,0.0
+temporal_frame_none_0.25,description,55,0.2
+temporal_frame_none_0.25,direction,37,0.08108108108108109
+temporal_frame_none_0.25,intention reasoning,34,0.11764705882352941
+temporal_frame_none_0.25,location,63,0.07936507936507936
+temporal_frame_none_0.25,others,11,0.09090909090909091
+temporal_frame_none_0.5,description,55,0.2727272727272727
+temporal_frame_none_0.5,direction,37,0.10810810810810811
+temporal_frame_none_0.5,intention reasoning,34,0.08823529411764706
+temporal_frame_none_0.5,location,63,0.09523809523809523
+temporal_frame_none_0.5,others,11,0.09090909090909091
+temporal_patch_0.1,description,55,0.21818181818181817
+temporal_patch_0.1,direction,37,0.10810810810810811
+temporal_patch_0.1,intention reasoning,34,0.058823529411764705
+temporal_patch_0.1,location,63,0.07936507936507936
+temporal_patch_0.1,others,11,0.0
+temporal_patch_0.25,description,55,0.2909090909090909
+temporal_patch_0.25,direction,37,0.10810810810810811
+temporal_patch_0.25,intention reasoning,34,0.11764705882352941
+temporal_patch_0.25,location,63,0.1111111111111111
+temporal_patch_0.25,others,11,0.09090909090909091
+temporal_patch_0.5,description,55,0.2909090909090909
+temporal_patch_0.5,direction,37,0.10810810810810811
+temporal_patch_0.5,intention reasoning,34,0.14705882352941177
+temporal_patch_0.5,location,63,0.12698412698412698
+temporal_patch_0.5,others,11,0.09090909090909091
+uniform_0.1,description,55,0.10909090909090909
+uniform_0.1,direction,37,0.08108108108108109
+uniform_0.1,intention reasoning,34,0.08823529411764706
+uniform_0.1,location,63,0.09523809523809523
+uniform_0.1,others,11,0.0
+uniform_0.25,description,55,0.2909090909090909
+uniform_0.25,direction,37,0.08108108108108109
+uniform_0.25,intention reasoning,34,0.11764705882352941
+uniform_0.25,location,63,0.07936507936507936
+uniform_0.25,others,11,0.09090909090909091
+uniform_0.5,description,55,0.23636363636363636
+uniform_0.5,direction,37,0.13513513513513514
+uniform_0.5,intention reasoning,34,0.11764705882352941
+uniform_0.5,location,63,0.09523809523809523
+uniform_0.5,others,11,0.09090909090909091
+unpruned,description,55,0.3090909090909091
+unpruned,direction,37,0.10810810810810811
+unpruned,intention reasoning,34,0.14705882352941177
+unpruned,location,63,0.1111111111111111
+unpruned,others,11,0.09090909090909091

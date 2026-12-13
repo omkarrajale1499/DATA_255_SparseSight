@@ -1,0 +1,201 @@
+video_id,question_id,question_type,timestamp (s),question,correct_answer
+2879,12.0,location,8.8,where is the bar?,on the right side ahead
+4246,5.0,direction,3.8,which side of the street has the argos store?,on the right side of the street
+2798,14.0,location,8.8,where is the golconda information sign to the archway?,to the right of the archway
+102,8.0,direction,5.5,which turn should i take to get to best buy from here?,a right turn
+234,12.0,direction,8.8,which store is located along the way on the right side?,staple office
+4410,5.2,location,1.1,what notable places of interest are visible ?,midland
+2688,1.2,location,1.2,where can i go to the nectar gardens?,make a u-turn and return and will be on your right
+2512,6.0,intention reasoning,5.5,which vehicle has the license plate ts 07 gm 3289?,motorcyclea between two cars in front of me
+2432,15.0,description,7.8,what's the license plate on the car in front?,ts07es8675
+2452,11.0,location,7.2,which clinic has the emergency services ?,dr. venus
+4297,7.0,direction,5.5,"when driving through this area, which direction should i follow to reach the great northern multi-storey ?",straight ahead
+2599,3.0,intention reasoning,3.8,which contact numbers for the water supply service on the truck next to me?,"9059175708, 8099994248"
+2758,2.0,description,2.2,which advertisement features a person playing a guitar?,zenith
+11,15.2,intention reasoning,2.5,"if i need to make a stop for both a car wash and a snack, can i find both services nearby?",no
+2896,5.0,intention reasoning,3.8,which vehicles should i be cautious about when i approach the srikara hospital billboard?,"i should be cautious about the red bus, the yellow bus, and the blue truck"
+1000,7.2,description,2.1,what shops are there along the road?,letters & wraps
+1000,10.0,location,7.2,which store can i expect to find luxury bathroom products?,the store with the toto sign
+2373,1.0,description,2.2,what is the registration number of the white motor cab?,ts07ua9722
+2555,13.2,others,2.4,what type of store is value mart?,not found
+2487,5.0,others,3.8,which vehicle has the license plate ts 08 ec 8631 and what brand is it?,"the white car, hyundai"
+2827,9.0,description,7.2,which product is being advertised on the large billboard and what is its key feature?,"shree xtra 550, next gen 3x ribbed bars"
+2405,14.0,description,8.8,what is the model year of the truck ?,eicher 2018
+366,14.0,description,8.8,which store am  i about to enter?,sprouts farmers market
+2850,1.0,intention reasoning,2.2,"what is the speed limit, and are there any traffic rules ?","the speed limit is 40, and you must follow traffic rules as indicated by cyberabad traffic police"
+2468,10.0,direction,7.2,where is the store related to antique art furniture?,on the left side of the street
+19,3.0,direction,4.3,"if i want to go to cava, on which side of the street should i look for it?",the right side
+4313,6.0,description,5.5,what is the speed limit on this road?,50
+2607,14.0,others,8.8,which car has the license plate ts09ey0477 and is directly ahead of me while waiting at the traffic light?,the white car in the middle lane
+34,3.0,location,3.8,where is hercules welding & boiler works inc. located ?,900 meeker ave bklyn ny 11222
+4451,2.0,description,2.2,which color is the traffic light showing for my direction?,green
+4366,14.1,direction,8.8,which direction should i head after passing the apollo theater to watch the show 'h'?,"turn right, continue straight ahead to reach jamie"
+2636,10.0,location,7.3,"what is the nearby eye hospital, and how can i get there from here?","maxi vision, head towards the left side of the road"
+4252,3.0,direction,3.8,which direction should i go to find the blues kitchen for some barbeque?,you should head towards the blues kitchen on your left
+4397,3.0,location,3.8,where can i find a place to eat seafood?,lobsterpot
+2631,6.2,others,7.8,"which vehicles in the traffic have visible license plates, and what are those numbers?","the white car ,the black car and the motorcycle, ts09ev0477 ,ts09ez9733 and ts15es8655"
+2631,1.2,description,7.8,which license plates can i see?,"ts09ev0477 ,ts09ez9733 and ts15es8655"
+11,8.1,description,6.5,what special offer is advertised here?,gas sale
+2374,10.0,location,7.2,where is the jaguar - motors located?,to the left of the traffic
+4299,10.0,description,7.2,what does the billboard say on the van in front of me?,kew electrical
+2844,7.0,direction,5.5,which way do i need to go to get to gowtham model school?,locate the school sign on the left side and head towards it
+2460,13.0,direction,8.8,where should i go to visit pesari's electro hub?,to the left side of the road
+41,1.0,direction,3.8,which direction should i be cautious of school children?,ahead
+2999,10.0,intention reasoning,7.2,how can i get to subsubst-9?,follow the arrow pointing to subsubst-9
+4018,3.0,description,3.8,what event is happening according to the advertisement featuring the party starts...?,some fashion event
+4241,11.0,location,7.2,which cafes are visible along this street?,cafe benjamin and noam cafe
+2487,13.2,intention reasoning,0.2,what should i be cautious of  ?,not found
+5027,7.0,direction,5.5,where should i go to follow j f kennedy blvd?,go straight ahead and turn left
+2628,3.0,direction,3.8,which way should i head to find stress relief products?,head towards vaporin stress out
+234,5.0,location,3.8,where is the 'bob's discount furniture' store located?,at 150
+2671,4.1,location,2.8,where is the nearest bank i could visit for some financial transactions?,the nearest bank is sbi (state bank of india)
+34,9.0,description,7.2,during which hours is the bus lane enforced on this street?,6am - 9am and 4pm - 7pm
+4065,4.0,intention reasoning,3.8,where should i contact to hire event furniture from the 'hire it' truck?,www.hireit-eventfurniture.com
+4631,1.0,location,2.2,where does the bus tour go?,london
+2460,2.0,description,2.2,which brand has an advertisement featuring a car on the billboard?,ford
+2663,8.0,location,5.5,which business has modern works?,devi sri modern works
+2990,14.0,location,8.8,which shop on this street tiffins and meals?,maharaja tiffins & chat
+2012,5.0,description,4.2,what is the type and color of the vehicle with the license plate ts07eh7579?,white hatchback
+122,7.0,location,5.5,which street am i on right now?,w 20 st
+4509,6.2,description,0.2,which type of waste solutions does o'hara edible oils company seem to offer?,i can't find it
+366,11.0,intention reasoning,7.2,what shopping carts are available?,near the right side in the parking lot
+34,11.0,intention reasoning,7.2,which company should i contact if i need welding or boiler work?,"hercules welding & boiler works, inc"
+4751,11.0,intention reasoning,7.2,"which company offers the hop-on, hop-off bus service i see, and where can i find out more information about them?",original tour
+4643,14.0,intention reasoning,8.8,what are the license plates of the car directly in front of me?,kle 772
+2452,9.0,description,7.2,what is the car with the license plate ts07en4732?,a red suzuki swift car
+4409,13.0,location,8.8,where can i park my car?,p (parking sign)
+19,2.0,description,2.5,which coffee shop is on the right side of the street?,gregorys coffee
+2607,3.0,description,3.8,which plywood company is it?,austinplywood
+4639,2.0,description,2.2,which company operates the red buses on this road?,london united
+2868,14.0,intention reasoning,8.8,which bus company does the bus on the right belong to?,orange
+2454,1.0,location,2.2,which building has the fitness center in it?,the building with the sign cloud fitness
+4410,5.3,location,7.2,what notable places of interest are visible ?,wok&go
+2879,11.0,others,7.2,how many vehicles ahead have the license plate starting with the code ts08?,one
+3,8.0,location,6.5,which street am i on?,on 4 av
+4252,8.0,description,5.5,what services do the vans with colas rail and bidfood provide?,rail infrastructure services and bidfood delivers food
+4588,13.2,location,0.2,where should i go to look for high street fashion?,i can't find it
+2767,5.0,intention reasoning,3.8,where cshows information about the red ribbon run event?,on the bus advertisements
+4631,7.0,location,1.2,where can i catch the hop-on hop-off tour bus to explore the city?,the original tour bus
+4409,9.0,description,7.2,which store in this area seems to have completed recent saless?,ony
+2457,2.0,direction,2.2,which direction should i head to find the arabian restaurant?,left
+4643,12.0,description,8.8,what does the 16 bus stop sign indicate about its service area or route options?,indicate the designation of a specific bus route or nearest stop
+4418,1.1,description,2.2,what is written on the back of the truck in front of me?,xtratherm
+2505,7.0,others,5.5,what type of store is shiva sai and what can i expect to find there?,a fancy and general store that sells a variety of everyday items
+4738,4.0,location,3.8,which building can i find the downside fisher youth club in?,the brick building on the right
+2004,5.0,description,4.2,which side of the road is the ghmc signboard located on?,the right side
+2550,8.2,intention reasoning,5.1,where can i find out more about the daily food offers ?,bhavani
+2551,5.0,location,3.8,where is a peps mattress store on this street?,next to king koil
+11,10.1,location,8.5,where can i get my car washed around here?,at the place with the car wash sign
+2468,6.0,location,5.5,where is the san oto family dhaba building?,right next to the building with the casa sign
+2317,2.0,description,2.2,what is the registration number of the uber cab in front of me?,ts07uc1400
+4509,12.0,intention reasoning,8.8,"which company do the maintenance and construction vans belong to, and what kind of work might they be performing in this area based on the text?","sedona civils, performing street lighting and civil engineering work"
+5184,1.0,direction,2.2,where should i turn?,turn right
+4065,9.0,intention reasoning,7.2,which company provides inspiring event furniture?,hire it
+5027,15.0,description,7.8,what is the exact name of the hotel i am looking for around here?,courtyard marriott
+3,9.0,intention reasoning,8.5,where can i buy electrical and electronic products nearby?,p.c. richard & son
+2550,8.1,intention reasoning,5.5,where can i find out more about the daily food offers ?,the roll & mom's delicacy
+102,6.0,location,5.5,which store should i go to to buy building materials?,go to the home depot
+4183,1.0,intention reasoning,2.2,how do i contact barry bros security?,you can call 020 7262 9009
+2550,14.0,direction,8.8,where do i need to turn after passing escort driving school?,left
+4266,5.1,location,3.8,where is the vegan restaurant?,keren view vegan restaurant
+4218,1.0,direction,2.2,which way should i go for reaching trafalgar square?,turn right
+4299,12.0,intention reasoning,8.8,how many vehicles are waiting at the red light in front of me?,3
+3,4.0,direction,4.5,which direction do i need to follow to reach barclays center?,head straight ahead
+2817,4.0,direction,3.8,what direction should i take to reach the american oncology institute?,follow the sign indicating 3km to the right
+330,1.0,direction,2.2,how do i get to the nearest subway station?,it is just ahead towards the black sign labeled subway
+4410,15.0,description,7.8,which shop is advertising a makeover?,lewis's
+4746,3.0,description,3.8,which bus service runs on this route?,a7
+2460,1.0,description,2.2,what is the license plate of the red mail vehicle?,ap-09 y-2660
+2995,5.0,intention reasoning,3.8,what should i do?,go slow
+4588,6.0,direction,5.5,"which street should i take to visit the next store, and are there any pedestrian crossings nearby?","take the main street, and there are pedestrian crossings right in front of the store"
+2631,1.1,description,0.2,which license plates can i see?,ts09ev0477 and ts15es8655
+4597,11.1,location,4.2,which store near me is associated with bob dylan?,mondo scpipto
+2767,10.1,others,7.2,what is the main theme of the event advertised on the bus and when and where is it happening?,"the main theme is race against hiv, and it is happening on dec 1, 2018, at people's plaza"
+4373,4.1,direction,3.8,which way should i go to follow the diversion?,follow the rightward arrow direction
+4703,12.0,description,8.8,could you tell me one of the license plates in front of us?,gc14 dxa
+4117,6.0,description,5.5,which sandwich shop is visible on the right?,pomme de pain
+2758,6.2,direction,0.2,which direction should i head in to reach the c-at building?,i can't find it
+4083,11.0,intention reasoning,7.2,which bus should i take to reach chiswick?,70
+104,2.0,intention reasoning,2.2,how much does it cost to recharge air conditioning?,99
+4451,6.0,direction,5.5,"if i want to find the way toward the shop with a yellow triangle sign, where should i be headed?",head straight
+2638,13.0,description,8.8,what is the color of the car with the license plate ap28 td 5083?,grey
+2798,7.0,location,5.5,where is the picnic spot ?,the picnic spot is located to the left
+2477,3.0,location,3.8,where is store with the word waseem on this road?,on the right side of the road
+4720,1.0,others,2.2,what kind of food options does itsu offer on the storefront?,"sushi, rice bowls, soups, and hot noodles"
+4294,3.0,location,3.8,which establishment should i look for to rent a car?,enterprise
+102,10.0,location,7.2,what side of the street is the home depot located on?,the left side of the street
+287,6.2,location,0.5,is there no parking here?,no
+2663,12.0,description,8.8,which activity about making happiness rent-free is shown on the bulletin board?,t-roc property show
+2868,13.0,description,8.8,what is the speed limit on this road?,40
+4093,1.0,description,2.2,what is written on the back of the truck i am following?,hire it
+2432,4.0,location,3.8,which branch of malabar gold & diamonds am i near?,kondapur
+2830,10.0,location,7.3,where is the nearest store that stocks ncl light weight autoclaved bricks?,it is on the left side by the large billboard
+4218,2.0,direction,2.2,"if i'm heading towards parliament square, am i going in the right direction by continuing straight?",yes
+2892,7.0,location,5.5,where should i head to if i need medical assistance?,vijaya hospital
+2628,5.0,location,3.8,where is the advertisement promoting relief from headaches displayed in relation to the digital sign?,to the right of the digital sign
+2634,3.0,description,3.8,which building has a sign with the word 'mehfil' on it?,the orange building with a white sign
+4509,9.1,intention reasoning,4.2,which company is responsible for civil duties here?,sedona civils
+2818,10.0,location,7.2,where is the nearest public toilet sign?,"it is on the right side, visible on a signpost at the edge of the sidewalk"
+2460,3.1,description,3.8,what is the speed limit?,30
+4639,3.0,description,3.8,what do the license plates suggest about the vehicles' possible registrations?,they are registered in the uk
+2823,13.0,direction,8.8,where do i need to turn to reach the citizens specialty hospital?,right
+2452,2.0,location,2.2,where is information about the services offered by dr. venus available?,billboard beside the road
+4241,15.0,location,7.8,"where can i find the oriental buffet,?",on the left side of the street
+4410,14.2,direction,9.8,how do i get to the liverpool central metro station ?,turn back and find sign m liverpool central
+2477,15.0,description,7.8,which bazaar is i see?,china bazar
+2477,4.0,direction,3.8,which way should i go to shop at china bazar?,toward the left
+2822,5.0,intention reasoning,3.8,which hospital offer specialized cancer care?,american oncology institute
+4631,5.0,intention reasoning,3.8,how can i keep up with the tour bus if it makes a stop?,use the hop-on hop-off service
+2990,5.0,location,3.8,which store is next to deepti?,a-one
+4117,1.0,intention reasoning,2.2,what phone number should i call for bus driver vacancies?,0800 389 9799
+2485,6.2,description,4.1,what advertisement i can see ?,arshi
+2995,3.0,intention reasoning,3.8,what is the traffic rule i should follow?,compul sory keep left
+2374,1.0,description,2.2,which vehicle in front of me is a motor cab?,car with license plate number ts07uas722
+2999,15.0,others,7.8,how many labeled substations do i pass by ?,two
+2830,6.2,location,9.1,where can i find promotions for haier products?,on the yellow delivery truck in front of you
+4093,14.0,location,8.8,where can i find detailed information or services offered by the company mentioned on the truck?,www.hireit-eventfurniture.com
+4268,5.0,direction,3.8,which direction should i take to avoid the 'no entry' sign and stay within the speed limit?,take a u-turn and ensure not to exceed the speed limit of 20 mph
+2457,11.0,direction,7.2,which way do i need to go to reach the boutique mall mentioned on the billboard?,follow the red arrow on the just for u billboard
+4018,7.0,direction,5.5,what bus route number should i take to get on the next bus going in this direction?,94
+2634,2.0,description,2.2,what offer is available related to a debit card?,get 6%. and me!
+4118,8.0,description,5.5,what business or service does the van in front of me provide?,salon services
+4366,14.2,direction,1.0,which direction should i head after passing the apollo theater to watch the show 'h'?,there is no musical here called jamie
+2767,2.0,description,2.2,which bus campaign is promoting awareness against hiv?,red ribbon run
+4065,2.0,description,2.2,which company is on the white truck and what services might they offer?,"hire it, and they offer event furniture"
+2550,7.0,intention reasoning,5.5,which store should i visit to get a new mobile phone?,new bright mobile world
+2317,13.0,location,8.8,where should i go to catch a bus on this road?,to the bus bay
+4410,6.0,intention reasoning,5.5,can i park my car next to lunchdis?,"yes, there are several parked cars"
+4395,4.2,description,8.9,what is the license plate that can be seen ahead?,lf63xzu
+4751,2.0,direction,2.2,which direction do i need to go to follow the hop-on hop-off bus route?,straight
+2012,3.0,location,4.2,where can i find the motorcycle with the license plate mp-04 nx 4986?,to the right near the tree line
+4418,15.0,direction,7.8,where should i go if i intend to follow the shred-it truck?,left
+2671,4.2,location,0.2,where is the nearest bank i could visit for some financial transactions?,i can't find it
+4241,2.0,location,2.2,where can i catch a mini cab around here?,mini cabs
+4497,4.0,description,3.8,what is the speed limit on this road?,20
+2776,4.0,description,3.8,what is the date and location of the red ribbon run?,"dec 1, 2018, people's plaza"
+2663,15.0,location,7.8,where is the helmet world store?,next to the no parking sign on the left
+4397,9.0,location,7.2,"which building or location seems to house multiple businesses, including a coffee shop and possibly other food options?",liverpool central
+4397,5.0,location,3.8,where can i grab a coffee around here?,starbucks coffee
+4366,12.0,location,8.8,what company provides executive travel services?,abbey travel
+2468,4.1,description,3.8,what is the speed limit ?,30
+333,4.0,intention reasoning,3.8,where can i rent a van for $19.95?,u-haul
+122,14.0,location,8.8,where can i find a place to eat nearby?,look for a place with the sign pizza
+4662,5.0,intention reasoning,3.8,which website should i visit to get more information about the bus services?,visit www.towertransit.co.uk for more information about the bus services
+4632,6.1,direction,2.4,where should i turn to follow the ring road?,"a3, a2, a13"
+2770,15.0,others,7.8,how many vehicles ahead of me have license plates?,5
+4118,3.0,direction,3.8,where is the diverted traffic being directed to?,the diverted traffic is being directed to the left
+4433,4.0,location,3.8,where can i buy some ginger beer?,ginger beer
+4410,2.0,location,2.2,"where is the pub named midland, and does the pub advertise any specials?","on the left, and it advertises carlsberg"
+2405,13.0,location,8.8,which shop am i near that likely sells medical supplies?,med plus
+2468,3.0,location,3.8,which shop is opposite “casa” on the road?,twins
+11,11.0,location,8.5,which places can i stop at for a quick snack?,at the location called snack & shop
+2817,3.0,others,3.8,how far is it to the american oncology institute?,3km
+4602,9.0,description,7.2,what is the bus number that goes past the area with the next store?,bus number 73
+2636,2.0,location,2.2,which brand seems to be located near my home hub?,broadridge
+4297,15.0,direction,7.8,which direction should i go to for visiting the building housing grant thornton?,head towards the building on the right
+2631,8.0,description,5.5,which destinations are indicated by the electronic signboard?,"secunderabad, somajiguda, panjagutta"
+4246,9.0,location,7.2,where is the nearest bus stop around here?,in front of the paddy power shop
+2995,7.0,location,5.5,where can i find the top star store?,near the left side close to the beginning
+4703,2.0,intention reasoning,2.2,which store should i go to for accessories for my new smartphone?,carphone warehouse
+2405,5.0,location,3.8,which business can be found next to ganesh on this street?,laxmi plywood
+2896,1.0,description,2.2,which school  is shown on the yellow bus?,sanskriti school

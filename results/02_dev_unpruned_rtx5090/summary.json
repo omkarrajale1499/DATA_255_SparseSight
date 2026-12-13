@@ -1,0 +1,50 @@
+{
+  "status": "complete",
+  "split": "outdoor_dev",
+  "n_questions": 200,
+  "preprocessing_protocol": "video_size_enforced_v3",
+  "visual_tokens_min": 8064,
+  "visual_tokens_max": 8064,
+  "configured_visual_token_cap": 8192,
+  "n_videos": 107,
+  "exact_match": 0.165,
+  "anls": 0.2539719733054986,
+  "exact_match_video_bootstrap_ci95": [
+    0.11734009457441513,
+    0.2146347848295237
+  ],
+  "anls_video_bootstrap_ci95": [
+    0.20191699229099314,
+    0.30663647998771604
+  ],
+  "prediction_instability_questions": 0,
+  "truncated_first_predictions": 0,
+  "peak_allocated_gib": 8.692797183990479,
+  "peak_reserved_gib": 15.83984375,
+  "timing": {
+    "video_decode_s": {
+      "mean_s": 0.1550065939900669,
+      "across_question_sd_s": 0.06612039804035645
+    },
+    "preprocessing_transfer_s": {
+      "mean_s": 0.16780351761009663,
+      "across_question_sd_s": 0.02467053288670251
+    },
+    "generation_s": {
+      "mean_s": 1.2158957498641394,
+      "across_question_sd_s": 0.11088149694608963
+    },
+    "prefill_forward_s": {
+      "mean_s": 1.09959340693579,
+      "across_question_sd_s": 0.03546075552764308
+    },
+    "decode_forward_s": {
+      "mean_s": 0.10534777989180294,
+      "across_question_sd_s": 0.09772506697553034
+    },
+    "end_to_end_s": {
+      "mean_s": 1.5389021746432119,
+      "across_question_sd_s": 0.14453220530385835
+    }
+  }
+}

@@ -1,0 +1,121 @@
+﻿auditor,task,block,video_id,question_id,question_type,question,reference,ocr_text,model_answer,em,anls,is_answer_text_human,semantic_correct_human,requires_exact_scene_text,note,labelled_at
+pratiksha kaushik,task1_ocr_match,,2604,1.2,description,what is the registration number of the car directly in front of me?,ts10eb1286,TS1OEB1286],,,,yes,,,,2026-11-30T04:23:18.179Z
+pratiksha kaushik,task1_ocr_match,,4358,4.0,description,what is the slogan on the white bus that passed by?,enjoy your journey,njoy your journey,,,,yes,,,,2026-11-30T04:23:23.962Z
+pratiksha kaushik,task1_ocr_match,,5078,13.0,location,where is the beauty supply store located?,121 chamber st,121 CMAMBER SL,,,,yes,,,,2026-11-30T04:24:46.043Z
+pratiksha kaushik,task1_ocr_match,,2491,9.1,location,what are some nearby businesses or hotels?,majestic,TAJESTIC,,,,unsure,,,,2026-11-30T04:31:36.302Z
+pratiksha kaushik,task1_ocr_match,,317,3.0,location,what businesses are located at the intersection i'm currently at?,bath & body works,Bath& Body Works,,,,yes,,,,2026-11-30T04:25:05.393Z
+pratiksha kaushik,task1_ocr_match,,200,3.0,location,where is the nearest atm in this area?,chase,'CHAS,,,,part,,,,2026-11-30T04:31:41.119Z
+pratiksha kaushik,task1_ocr_match,,4123,2.0,location,which organization is responsible for renting out the available property ?,openrent,OpenRont,,,,yes,,,,2026-11-30T04:25:13.042Z
+pratiksha kaushik,task1_ocr_match,,5021,9.0,location,where can i perform my bank transactions?,regions,"REGIOn""",,,,part,,,,2026-11-30T04:31:45.680Z
+pratiksha kaushik,task1_ocr_match,,4708,9.0,location,is there a specific area mentioned for same-day flower delivery?,london,London,,,,yes,,,,2026-11-30T04:31:50.516Z
+pratiksha kaushik,task1_ocr_match,,259,10.0,direction,which street should i turn onto if i want to avoid making a left turn from the left turn bay?,atlantic av,Atlantic Av,,,,yes,,,,2026-11-30T04:25:27.243Z
+pratiksha kaushik,task1_ocr_match,,5077,8.0,location,what establishment is now open?,hanover olympic,HANOYEROLYMPIC,,,,yes,,,,2026-11-30T04:25:29.509Z
+pratiksha kaushik,task1_ocr_match,,2041,8.0,description,what brand of bread is advertised on the side of the bus?,manikchand,Manikchand,,,,yes,,,,2026-11-30T04:25:32.393Z
+pratiksha kaushik,task1_ocr_match,,349,10.0,intention reasoning,what's the contact information for the metropolitan warehouse & delivery service?,800.300.7417,1800.300.7417,,,,yes,,,,2026-11-30T04:31:59.018Z
+pratiksha kaushik,task1_ocr_match,,2465,5.0,description,what text is displayed on the right large billboard?,9885119144,9835119144,,,,yes,,,,2026-11-30T04:25:57.259Z
+pratiksha kaushik,task1_ocr_match,,2795,1.0,location,which hotel is for getting some meals?,k.g.n hotel,KGN HOTEL,,,,yes,,,,2026-11-30T04:25:59.909Z
+pratiksha kaushik,task1_ocr_match,,2593,1.0,description,which restaurant is advertising a biryani on the billboard?,behrouz,HEHROUZ,,,,yes,,,,2026-11-30T04:26:02.225Z
+pratiksha kaushik,task1_ocr_match,,4165,11.0,intention reasoning,which services does the courier company in front offer that might be useful for my overnight shipping needs?,uk overnight courier,VK Overnight couricr,,,,yes,,,,2026-11-30T04:28:14.106Z
+pratiksha kaushik,task1_ocr_match,,2354,15.1,location,which clinic offers homeopathic services here?,home clinic,[HoMeo CLINIcT,,,,yes,,,,2026-11-30T04:28:15.972Z
+pratiksha kaushik,task1_ocr_match,,4039,12.0,description,what infant product is advertised on the bus  in front of me?,wellbaby,ellbaby,,,,part,,,,2026-11-30T04:32:07.884Z
+pratiksha kaushik,task1_ocr_match,,4248,11.0,others,how far is the parking spot from here?,250 m,250m,,,,yes,,,,2026-11-30T04:28:26.188Z
+pratiksha kaushik,task2_answer_meaning,C,2550,14.0,direction,where do i need to turn after passing escort driving school?,left,,right,0,0,,wrong,exact,,2026-11-30T04:33:28.050Z
+pratiksha kaushik,task2_answer_meaning,C,2767,5.0,intention reasoning,where cshows information about the red ribbon run event?,on the bus advertisements,,bus,0,0,,correct,not_exact,,2026-11-30T04:33:35.399Z
+pratiksha kaushik,task2_answer_meaning,C,4065,9.0,intention reasoning,which company provides inspiring event furniture?,hire it,,Hire it.,1,0.875,,correct,exact,,2026-11-30T05:32:24.985Z
+pratiksha kaushik,task2_answer_meaning,C,2607,3.0,description,which plywood company is it?,austinplywood,,AUSTIN,0,0,,correct,exact,,2026-11-30T05:32:26.068Z
+pratiksha kaushik,task2_answer_meaning,C,366,14.0,description,which store am  i about to enter?,sprouts farmers market,,SPROUTS,0,0,,correct,exact,,2026-11-30T05:32:27.385Z
+pratiksha kaushik,task2_answer_meaning,C,4241,11.0,location,which cafes are visible along this street?,cafe benjamin and noam cafe,,BENJAMIN,0,0,,correct,exact,,2026-11-30T05:32:28.801Z
+pratiksha kaushik,task2_answer_meaning,C,2671,4.1,location,where is the nearest bank i could visit for some financial transactions?,the nearest bank is sbi (state bank of india),,SBI,0,0,,correct,exact,,2026-11-30T05:32:29.935Z
+pratiksha kaushik,task2_answer_meaning,C,3,9.0,intention reasoning,where can i buy electrical and electronic products nearby?,p.c. richard & son,,PC RICHARD & SON,0,0.889,,correct,exact,,2026-11-30T05:32:31.201Z
+pratiksha kaushik,task2_answer_meaning,C,2990,14.0,location,which shop on this street tiffins and meals?,maharaja tiffins & chat,,Rajendra Market,0,0,,wrong,exact,,2026-11-30T04:34:09.466Z
+pratiksha kaushik,task2_answer_meaning,C,1000,7.2,description,what shops are there along the road?,letters & wraps,,Vehicle Letter Wraps,0,0,,partly,exact,,2026-11-30T04:34:29.815Z
+pratiksha kaushik,task2_answer_meaning,C,2995,3.0,intention reasoning,what is the traffic rule i should follow?,compul sory keep left,,Keep Left,0,0,,unsure,not_exact,,2026-11-30T05:32:34.452Z
+pratiksha kaushik,task2_answer_meaning,C,4297,15.0,direction,which direction should i go to for visiting the building housing grant thornton?,head towards the building on the right,,right,0,0,,correct,not_exact,,2026-11-30T05:32:36.354Z
+pratiksha kaushik,task2_answer_meaning,C,3,8.0,location,which street am i on?,on 4 av,,4 Av,0,0.571,,correct,not_exact,,2026-11-30T05:32:38.151Z
+pratiksha kaushik,task2_answer_meaning,C,234,5.0,location,where is the 'bob's discount furniture' store located?,at 150,,on the right side of the road,0,0,,wrong,not_exact,,2026-11-30T05:32:40.352Z
+pratiksha kaushik,task2_answer_meaning,C,2688,1.2,location,where can i go to the nectar gardens?,make a u-turn and return and will be on your right,,by car,0,0,,wrong,exact,,2026-11-30T05:32:41.805Z
+pratiksha kaushik,task2_answer_meaning,C,4631,7.0,location,where can i catch the hop-on hop-off tour bus to explore the city?,the original tour bus,,LONDON,0,0,,unsure,exact,,2026-11-30T05:32:44.052Z
+pratiksha kaushik,task2_answer_meaning,C,3,4.0,direction,which direction do i need to follow to reach barclays center?,head straight ahead,,right,0,0,,wrong,not_exact,,2026-11-30T05:33:00.301Z
+pratiksha kaushik,task2_answer_meaning,C,4294,3.0,location,which establishment should i look for to rent a car?,enterprise,,Enterprise,1,1,,correct,exact,,2026-11-30T05:33:01.667Z
+pratiksha kaushik,task2_answer_meaning,C,4418,1.1,description,what is written on the back of the truck in front of me?,xtratherm,,Xtratherm.,1,0.9,,correct,exact,,2026-11-30T05:33:03.001Z
+pratiksha kaushik,task2_answer_meaning,C,2512,6.0,intention reasoning,which vehicle has the license plate ts 07 gm 3289?,motorcyclea between two cars in front of me,,motorcycle,0,0,,correct,exact,,2026-11-30T05:33:04.118Z
+pratiksha kaushik,task2_answer_meaning,C,4065,2.0,description,which company is on the white truck and what services might they offer?,"hire it, and they offer event furniture",,Relay. Technical car transport.,0,0,,wrong,exact,,2026-11-30T05:33:05.467Z
+pratiksha kaushik,task2_answer_meaning,C,4366,14.2,direction,which direction should i head after passing the apollo theater to watch the show 'h'?,there is no musical here called jamie,,right,0,0,,unsure,not_exact,,2026-11-30T05:33:07.552Z
+pratiksha kaushik,task2_answer_meaning,C,11,11.0,location,which places can i stop at for a quick snack?,at the location called snack & shop,,SNACK & SHOP,0,0,,correct,exact,,2026-11-30T05:33:09.300Z
+pratiksha kaushik,task2_answer_meaning,C,4118,8.0,description,what business or service does the van in front of me provide?,salon services,,Delivery Service,0,0.5,,wrong,exact,,2026-11-30T04:36:15.027Z
+pratiksha kaushik,task2_answer_meaning,C,4639,3.0,description,what do the license plates suggest about the vehicles' possible registrations?,they are registered in the uk,,UK,0,0,,correct,exact,,2026-11-30T05:33:11.135Z
+pratiksha kaushik,task2_answer_meaning,C,4268,5.0,direction,which direction should i take to avoid the 'no entry' sign and stay within the speed limit?,take a u-turn and ensure not to exceed the speed limit of 20 mph,,right,0,0,,wrong,not_exact,,2026-11-30T05:33:13.968Z
+pratiksha kaushik,task2_answer_meaning,C,2631,1.2,description,which license plates can i see?,"ts09ev0477 ,ts09ez9733 and ts15es8655",,TS09EVQ477 TS15 ES8655,0,0.514,,partly,not_exact,,2026-11-30T05:33:16.401Z
+pratiksha kaushik,task2_answer_meaning,C,2896,5.0,intention reasoning,which vehicles should i be cautious about when i approach the srikara hospital billboard?,"i should be cautious about the red bus, the yellow bus, and the blue truck",,motorcycle,0,0,,wrong,exact,,2026-11-30T05:33:18.451Z
+pratiksha kaushik,task2_answer_meaning,C,2636,10.0,location,"what is the nearby eye hospital, and how can i get there from here?","maxi vision, head towards the left side of the road",,MY HOME HUB.,0,0,,wrong,exact,,2026-11-30T05:33:19.650Z
+pratiksha kaushik,task2_answer_meaning,C,2457,11.0,direction,which way do i need to go to reach the boutique mall mentioned on the billboard?,follow the red arrow on the just for u billboard,,left,0,0,,wrong,not_exact,,2026-11-30T05:33:21.508Z
+pratiksha kaushik,task2_answer_meaning,C,2485,6.2,description,what advertisement i can see ?,arshi,,KUNZUNITED,0,0,,wrong,exact,,2026-11-30T05:33:22.921Z
+pratiksha kaushik,task2_answer_meaning,C,4738,4.0,location,which building can i find the downside fisher youth club in?,the brick building on the right,,50,0,0,,wrong,not_exact,,2026-11-30T05:33:24.252Z
+pratiksha kaushik,task2_answer_meaning,C,2550,7.0,intention reasoning,which store should i visit to get a new mobile phone?,new bright mobile world,,NET BRIGHT MOBILE WORLD,0,0.957,,partly,exact,,2026-11-30T05:33:26.168Z
+pratiksha kaushik,task2_answer_meaning,C,2671,4.2,location,where is the nearest bank i could visit for some financial transactions?,i can't find it,,LION,0,0,,wrong,exact,,2026-11-30T05:33:29.301Z
+pratiksha kaushik,task2_answer_meaning,C,2663,8.0,location,which business has modern works?,devi sri modern works,,LEADSPACE,0,0,,wrong,exact,,2026-11-30T05:33:32.684Z
+pratiksha kaushik,task2_answer_meaning,C,4183,1.0,intention reasoning,how do i contact barry bros security?,you can call 020 7262 9009,,7262 9009,0,0,,partly,not_exact,,2026-11-30T05:33:36.369Z
+pratiksha kaushik,task2_answer_meaning,C,2822,5.0,intention reasoning,which hospital offer specialized cancer care?,american oncology institute,,American Oncology Institute,1,1,,correct,exact,,2026-11-30T05:33:40.567Z
+pratiksha kaushik,task2_answer_meaning,C,4297,7.0,direction,"when driving through this area, which direction should i follow to reach the great northern multi-storey ?",straight ahead,,left,0,0,,wrong,not_exact,,2026-11-30T05:33:41.901Z
+pratiksha kaushik,task2_answer_meaning,C,5027,7.0,direction,where should i go to follow j f kennedy blvd?,go straight ahead and turn left,,filbert st,0,0,,wrong,exact,,2026-11-30T05:33:43.184Z
+pratiksha kaushik,task2_answer_meaning,C,2551,5.0,location,where is a peps mattress store on this street?,next to king koil,,left side,0,0,,wrong,not_exact,,2026-11-30T05:33:44.401Z
+pratiksha kaushik,task2_answer_meaning,C,2776,4.0,description,what is the date and location of the red ribbon run?,"dec 1, 2018, people's plaza",,DEDEC 2018,0,0,,partly,not_exact,,2026-11-30T05:33:46.988Z
+pratiksha kaushik,task2_answer_meaning,C,4241,2.0,location,where can i catch a mini cab around here?,mini cabs,,BENZANA,0,0,,wrong,exact,,2026-11-30T05:33:48.435Z
+pratiksha kaushik,task2_answer_meaning,C,5184,1.0,direction,where should i turn?,turn right,,right,0,0.5,,correct,not_exact,,2026-11-30T05:33:49.800Z
+pratiksha kaushik,task2_answer_meaning,C,4410,5.2,location,what notable places of interest are visible ?,midland,,MIDLAND,1,1,,correct,exact,,2026-11-30T05:33:51.634Z
+pratiksha kaushik,task2_answer_meaning,C,2468,6.0,location,where is the san oto family dhaba building?,right next to the building with the casa sign,,on the left side of the road,0,0,,wrong,not_exact,,2026-11-30T05:33:53.654Z
+pratiksha kaushik,task2_answer_meaning,C,2460,1.0,description,what is the license plate of the red mail vehicle?,ap-09 y-2660,,AP 09 Y 265660,0,0.714,,partly,not_exact,,2026-11-30T05:33:59.434Z
+pratiksha kaushik,task2_answer_meaning,C,4597,11.1,location,which store near me is associated with bob dylan?,mondo scpipto,,MONDO GITARO,0,0.538,,partly,exact,,2026-11-30T05:34:00.655Z
+pratiksha kaushik,task2_answer_meaning,C,2830,6.2,location,where can i find promotions for haier products?,on the yellow delivery truck in front of you,,on the billboard,0,0,,wrong,exact,,2026-11-30T05:34:02.667Z
+pratiksha kaushik,task2_answer_meaning,C,4266,5.1,location,where is the vegan restaurant?,keren view vegan restaurant,,20,0,0,,wrong,not_exact,,2026-11-30T05:34:04.900Z
+pratiksha kaushik,task2_answer_meaning,C,34,9.0,description,during which hours is the bus lane enforced on this street?,6am - 9am and 4pm - 7pm,,7AM-9PM,0,0,,wrong,not_exact,,2026-11-30T05:34:07.334Z
+pratiksha kaushik,task2_answer_meaning,D,2798,7.0,location,where is the picnic spot ?,the picnic spot is located to the left,,left side,0,0,,correct,,,2026-11-30T04:39:11.294Z
+pratiksha kaushik,task2_answer_meaning,D,41,1.0,direction,which direction should i be cautious of school children?,ahead,,left,0,0,,wrong,not_exact,,2026-11-30T05:29:30.190Z
+pratiksha kaushik,task2_answer_meaning,D,2636,2.0,location,which brand seems to be located near my home hub?,broadridge,,Broadridge,1,1,,correct,,,2026-11-30T04:39:31.443Z
+pratiksha kaushik,task2_answer_meaning,D,4018,7.0,direction,what bus route number should i take to get on the next bus going in this direction?,94,,94,1,1,,correct,not_exact,,2026-11-30T05:29:48.419Z
+pratiksha kaushik,task2_answer_meaning,D,2477,15.0,description,which bazaar is i see?,china bazar,,China Bazar,1,1,,correct,exact,,2026-11-30T05:29:51.269Z
+pratiksha kaushik,task2_answer_meaning,D,2879,11.0,others,how many vehicles ahead have the license plate starting with the code ts08?,one,,2,0,0,,wrong,not_exact,,2026-11-30T05:29:53.902Z
+pratiksha kaushik,task2_answer_meaning,D,2868,14.0,intention reasoning,which bus company does the bus on the right belong to?,orange,,NACO,0,0,,wrong,exact,,2026-11-30T05:29:57.686Z
+pratiksha kaushik,task2_answer_meaning,D,122,7.0,location,which street am i on right now?,w 20 st,,W 20 ST,1,1,,correct,exact,,2026-11-30T05:30:00.785Z
+pratiksha kaushik,task2_answer_meaning,D,4018,3.0,description,what event is happening according to the advertisement featuring the party starts...?,some fashion event,,The party starts here,0,0,,wrong,exact,,2026-11-30T05:30:04.086Z
+pratiksha kaushik,task2_answer_meaning,D,19,3.0,direction,"if i want to go to cava, on which side of the street should i look for it?",the right side,,right,0,0,,correct,not_exact,,2026-11-30T05:30:05.902Z
+pratiksha kaushik,task2_answer_meaning,D,4509,12.0,intention reasoning,"which company do the maintenance and construction vans belong to, and what kind of work might they be performing in this area based on the text?","sedona civils, performing street lighting and civil engineering work",,The maintenance and construction vans belong to Sedona Civils. They might be performing work related to waste cooking oil collection or other similar tasks.,0,0,,correct,exact,,2026-11-30T05:30:07.769Z
+pratiksha kaushik,task2_answer_meaning,D,2555,13.2,others,what type of store is value mart?,not found,,supermarket,0,0,,wrong,exact,,2026-11-30T05:30:10.242Z
+pratiksha kaushik,task2_answer_meaning,D,4252,3.0,direction,which direction should i go to find the blues kitchen for some barbeque?,you should head towards the blues kitchen on your left,,left,0,0,,correct,not_exact,,2026-11-30T05:30:13.173Z
+pratiksha kaushik,task2_answer_meaning,D,287,6.2,location,is there no parking here?,no,,yes,0,0,,wrong,not_exact,,2026-11-30T05:30:16.786Z
+pratiksha kaushik,task2_answer_meaning,D,2663,12.0,description,which activity about making happiness rent-free is shown on the bulletin board?,t-roc property show,,PROPERTY SHOW,0,0.684,,correct,exact,,2026-11-30T05:30:18.702Z
+pratiksha kaushik,task2_answer_meaning,D,104,2.0,intention reasoning,how much does it cost to recharge air conditioning?,99,,$ 99,0,0.5,,correct,not_exact,,2026-11-30T05:30:19.890Z
+pratiksha kaushik,task2_answer_meaning,D,102,8.0,direction,which turn should i take to get to best buy from here?,a right turn,,right,0,0,,correct,not_exact,,2026-11-30T05:30:21.936Z
+pratiksha kaushik,task2_answer_meaning,D,2004,5.0,description,which side of the road is the ghmc signboard located on?,the right side,,left,0,0,,wrong,not_exact,,2026-11-30T05:30:24.222Z
+pratiksha kaushik,task2_answer_meaning,D,4632,6.1,direction,where should i turn to follow the ring road?,"a3, a2, a13",,right,0,0,,wrong,not_exact,,2026-11-30T05:30:26.220Z
+pratiksha kaushik,task2_answer_meaning,D,19,2.0,description,which coffee shop is on the right side of the street?,gregorys coffee,,Gregory's Coffee,1,0.938,,correct,exact,,2026-11-30T05:30:27.719Z
+pratiksha kaushik,task2_answer_meaning,D,2460,3.1,description,what is the speed limit?,30,,30,1,1,,correct,not_exact,,2026-11-30T05:30:30.319Z
+pratiksha kaushik,task2_answer_meaning,D,2663,15.0,location,where is the helmet world store?,next to the no parking sign on the left,,MAD 23,0,0,,wrong,not_exact,,2026-11-30T05:30:37.168Z
+pratiksha kaushik,task2_answer_meaning,D,2628,3.0,direction,which way should i head to find stress relief products?,head towards vaporin stress out,,right,0,0,,wrong,not_exact,,2026-11-30T05:30:38.902Z
+pratiksha kaushik,task2_answer_meaning,D,11,8.1,description,what special offer is advertised here?,gas sale,,Gas Sale,1,1,,correct,exact,,2026-11-30T05:30:41.470Z
+pratiksha kaushik,task2_answer_meaning,D,2770,15.0,others,how many vehicles ahead of me have license plates?,5,,3,0,0,,wrong,not_exact,,2026-11-30T05:30:46.135Z
+pratiksha kaushik,task2_answer_meaning,D,4366,12.0,location,what company provides executive travel services?,abbey travel,,ABBEVIE,0,0,,partly,exact,,2026-11-30T05:30:48.202Z
+pratiksha kaushik,task2_answer_meaning,D,122,14.0,location,where can i find a place to eat nearby?,look for a place with the sign pizza,,PIZZA,0,0,,partly,exact,,2026-11-30T05:30:50.918Z
+pratiksha kaushik,task2_answer_meaning,D,2634,3.0,description,which building has a sign with the word 'mehfil' on it?,the orange building with a white sign,,left,0,0,,wrong,not_exact,,2026-11-30T05:30:52.352Z
+pratiksha kaushik,task2_answer_meaning,D,4313,6.0,description,what is the speed limit on this road?,50,,30,0,0.5,,wrong,not_exact,,2026-11-30T05:30:53.852Z
+pratiksha kaushik,task2_answer_meaning,D,2550,8.1,intention reasoning,where can i find out more about the daily food offers ?,the roll & mom's delicacy,,PART TIME RESTAURANT,0,0,,wrong,exact,,2026-11-30T05:30:55.622Z
+pratiksha kaushik,task2_answer_meaning,D,4397,5.0,location,where can i grab a coffee around here?,starbucks coffee,,Starbucks,0,0.562,,correct,exact,,2026-11-30T05:30:57.335Z
+pratiksha kaushik,task2_answer_meaning,D,330,1.0,direction,how do i get to the nearest subway station?,it is just ahead towards the black sign labeled subway,,Subway,0,0,,correct,exact,,2026-11-30T05:30:58.619Z
+pratiksha kaushik,task2_answer_meaning,D,2505,7.0,others,what type of store is shiva sai and what can i expect to find there?,a fancy and general store that sells a variety of everyday items,,general stores,0,0,,correct,exact,,2026-11-30T05:31:00.152Z
+pratiksha kaushik,task2_answer_meaning,D,4602,9.0,description,what is the bus number that goes past the area with the next store?,bus number 73,,73,0,0,,correct,exact,,2026-11-30T05:31:02.270Z
+pratiksha kaushik,task2_answer_meaning,D,34,11.0,intention reasoning,which company should i contact if i need welding or boiler work?,"hercules welding & boiler works, inc",,HERCULES WELDING & BOILER WORKS INC.,1,0.944,,correct,exact,,2026-11-30T05:31:44.152Z
+pratiksha kaushik,task2_answer_meaning,D,4509,9.1,intention reasoning,which company is responsible for civil duties here?,sedona civils,,SSESNIA Caddis,0,0,,partly,exact,,2026-11-30T05:31:45.835Z
+pratiksha kaushik,task2_answer_meaning,D,4410,2.0,location,"where is the pub named midland, and does the pub advertise any specials?","on the left, and it advertises carlsberg",,The pub is on the left side of the road.,0,0,,correct,not_exact,,2026-11-30T05:31:47.701Z
+pratiksha kaushik,task2_answer_meaning,D,2868,13.0,description,what is the speed limit on this road?,40,,30,0,0.5,,wrong,not_exact,,2026-11-30T05:31:49.585Z
+pratiksha kaushik,task2_answer_meaning,D,2468,3.0,location,which shop is opposite “casa” on the road?,twins,,MARKET,0,0,,wrong,exact,,2026-11-30T05:31:51.319Z
+pratiksha kaushik,task2_answer_meaning,D,4093,1.0,description,what is written on the back of the truck i am following?,hire it,,HIRE IT.,1,0.875,,correct,exact,,2026-11-30T05:31:52.935Z
+pratiksha kaushik,task2_answer_meaning,D,4703,2.0,intention reasoning,which store should i go to for accessories for my new smartphone?,carphone warehouse,,THE JUICE,0,0,,wrong,exact,,2026-11-30T05:31:54.318Z
+pratiksha kaushik,task2_answer_meaning,D,4631,1.0,location,where does the bus tour go?,london,,LONDON,1,1,,correct,exact,,2026-11-30T05:31:55.802Z
+pratiksha kaushik,task2_answer_meaning,D,2468,4.1,description,what is the speed limit ?,30,,30,1,1,,correct,not_exact,,2026-11-30T05:31:57.752Z
+pratiksha kaushik,task2_answer_meaning,D,4252,8.0,description,what services do the vans with colas rail and bidfood provide?,rail infrastructure services and bidfood delivers food,,NATIONWIDE DELIVERY,0,0,,wrong,exact,,2026-11-30T05:31:59.318Z
+pratiksha kaushik,task2_answer_meaning,D,2405,14.0,description,what is the model year of the truck ?,eicher 2018,,2019,0,0,,wrong,not_exact,,2026-11-30T05:32:00.634Z
+pratiksha kaushik,task2_answer_meaning,D,4397,9.0,location,"which building or location seems to house multiple businesses, including a coffee shop and possibly other food options?",liverpool central,,STARBUCKS COFFEE,0,0,,wrong,exact,,2026-11-30T04:43:23.210Z
+pratiksha kaushik,task2_answer_meaning,D,2628,5.0,location,where is the advertisement promoting relief from headaches displayed in relation to the digital sign?,to the right of the digital sign,,above,0,0,,wrong,not_exact,,2026-11-30T05:32:09.835Z
+pratiksha kaushik,task2_answer_meaning,D,2477,3.0,location,where is store with the word waseem on this road?,on the right side of the road,,right,0,0,,correct,not_exact,,2026-11-30T05:32:11.635Z
+pratiksha kaushik,task2_answer_meaning,D,4418,15.0,direction,where should i go if i intend to follow the shred-it truck?,left,,left lane,0,0,,correct,not_exact,,2026-11-30T05:32:13.118Z
+pratiksha kaushik,task2_answer_meaning,D,4065,4.0,intention reasoning,where should i contact to hire event furniture from the 'hire it' truck?,www.hireit-eventfurniture.com,,www.hireiteventfurniture.com,0,0.966,,correct,exact,,2026-11-30T05:32:15.135Z
